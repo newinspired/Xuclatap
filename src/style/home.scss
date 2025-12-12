@@ -1,0 +1,19 @@
+
+$georgia: 'Georgia', sans-serif;
+
+
+body{
+    background-color: #f7f4f0;
+}
+
+.container-first-section{
+    display: flex;
+    justify-content : center;
+    align-items: center;
+    margin-top : 50px;
+
+    img{
+        width: 780px;
+        height: auto;
+    }
+}

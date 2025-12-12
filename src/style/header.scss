@@ -1,0 +1,52 @@
+
+/* Titles styles */
+
+$title-color: #D40050;
+$title-font: "Cormorant", serif;
+
+
+
+header {
+    .container-header {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        font-family: $title-font;
+
+        .container-title {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding : 50px 0px;
+
+            h1 {
+                margin : 0px;
+                font-size : 55px;
+                color: $title-color;
+                font-weight: 300;
+            }
+
+            h2{
+                margin : 0px;
+                font-size : 24px;
+                font-weight: 300;
+                color : #9C9E9F;
+            }
+        }
+
+        .container-nav {
+            display: flex;
+            justify-content: center;
+            width : 100%;
+            gap: 4rem;
+
+            nav{
+                font-size : 22px;
+            }
+        }
+
+        
+    }
+}
