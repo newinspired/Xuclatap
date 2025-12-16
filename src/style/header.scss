@@ -7,6 +7,7 @@ $title-font: "Cormorant", serif;
 
 
 header {
+
     .container-header {
         display: flex;
         flex-direction: column;
@@ -42,7 +43,9 @@ header {
             width : 100%;
             gap: 4rem;
 
-            nav{
+            a {
+                all : unset;
+                cursor : pointer;
                 font-size : 22px;
             }
         }

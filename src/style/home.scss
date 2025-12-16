@@ -1,19 +1,72 @@
 
-$georgia: 'Georgia', sans-serif;
-
+$title-font: "Cormorant", serif;
+$title-color: #D40050;
 
 body{
     background-color: #f7f4f0;
+    margin : 0px;
 }
 
+h2{
+    font-family : $title-font;
+    font-weight : 300;
+    font-size : 40px;
+    text-align : center;
+    margin : 0px;
+    color : $title-color;
+}
+
+
+/*SECTION FIRST*/
 .container-first-section{
     display: flex;
+    flex-direction: column;
     justify-content : center;
     align-items: center;
     margin-top : 50px;
 
     img{
-        width: 780px;
         height: auto;
+        width : 100%;
     }
+
+    p{
+        text-align: center;
+        font-size: 22px;
+        color : black;
+        font-weight : bold;
+        font-family : $title-font;
+        margin : 0px;
+    }   
 }
+
+/*SECTION SECOND*/
+
+.container-second-section{
+    display: flex;
+    flex-direction: column;
+    justify-content : center;
+    align-items: center;
+    margin-top : 50px;
+}
+
+/*SECTION THIRD*/
+
+.container-third-section{
+    display: flex;
+    flex-direction: column;
+    justify-content : center;
+    align-items: center;
+    margin-top : 50px;
+
+    .container-img-text{
+        display: flex;
+
+        img{
+            height: auto;
+            width : 500px;
+        }
+    }
+    
+}
+

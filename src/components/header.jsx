@@ -1,5 +1,5 @@
 import "../style/header.scss";
-
+import { Link } from "react-router-dom";
 
 const Header = () => {
     return (        
@@ -10,10 +10,10 @@ const Header = () => {
                     <h2>CONFRERIE DES GRANDS VINAIGRES</h2>
                 </div>
                 <div className="container-nav">
-                    <nav>Accueil</nav>
-                    <nav>Les mystères du vinaigre</nav>
-                    <nav>Bibliothèque de recettes</nav>
-                    <nav>Contact</nav>
+                    <Link to="/">Accueil</Link>
+                    <Link to="/histoire">Les mystères du vinaigre</Link>
+                    <Link to="/bibliotheque">Bibliothèque de recettes</Link>
+                    <Link to="/contact">Contact</Link>
                 </div>
             </div>
         </header>

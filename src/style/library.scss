@@ -1,0 +1,38 @@
+$title-font: "Cormorant", serif;
+$title-color: #D40050;
+
+h2{
+    font-family : $title-font;
+    font-weight : 300;
+    font-size : 40px;
+    text-align : center;
+    margin : 0px;
+    color : $title-color;
+}
+
+
+
+
+
+
+.library{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    .filters-and-login {
+        display: flex;
+        gap : 2rem;
+
+        .filters{
+            display: flex;
+            gap: 4rem;
+
+            button {
+                all : unset ;
+                cursor : pointer;
+            }
+        }
+    }
+}   
