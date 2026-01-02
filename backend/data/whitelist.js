@@ -5,8 +5,8 @@
 
 export const WAITLIST = [
   {
-    email: "president@xuclatap.fr",
-    password: "secret1",
+    email: "caca@gmail.com",
+    password: "caca",
     name: "Jean-Luc"
   }
 ];

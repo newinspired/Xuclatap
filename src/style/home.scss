@@ -1,72 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
 
-$title-font: "Cormorant", serif;
+$title-font: "Cormorant Garamond", serif;
+$p-font: 'Inter', sans-serif;
+
 $title-color: #D40050;
 
+html {
+    font-size : 10px;
+}
+
 body{
-    background-color: #f7f4f0;
+    background-color: #ffffff;
     margin : 0px;
 }
 
 h2{
     font-family : $title-font;
-    font-weight : 300;
-    font-size : 40px;
+    font-weight : 500;
+    font-size : clamp(3rem, 3vw, 5rem);
     text-align : center;
     margin : 0px;
     color : $title-color;
 }
 
-
-/*SECTION FIRST*/
-.container-first-section{
-    display: flex;
-    flex-direction: column;
-    justify-content : center;
-    align-items: center;
-    margin-top : 50px;
-
-    img{
-        height: auto;
-        width : 100%;
-    }
-
-    p{
-        text-align: center;
-        font-size: 22px;
-        color : black;
-        font-weight : bold;
-        font-family : $title-font;
-        margin : 0px;
-    }   
+p, ul, blockquote{
+    font-family : $p-font;
+    font-size : 18px;
+    font-weight : 300;
+    padding : 0px 20vw;
 }
 
-/*SECTION SECOND*/
-
-.container-second-section{
-    display: flex;
-    flex-direction: column;
-    justify-content : center;
-    align-items: center;
-    margin-top : 50px;
+.tab {
+  display: inline-block;
+  width: 4rem;
 }
 
-/*SECTION THIRD*/
+/*================= ZERO ================= */
 
-.container-third-section{
+.part-zero{
     display: flex;
-    flex-direction: column;
-    justify-content : center;
-    align-items: center;
-    margin-top : 50px;
+    justify-content: center;
+        img{
+            width : 100%;              
+            max-width: 100%;          
+            height: auto;             
+            image-rendering: auto;   
+            
+            @media (max-width: 480px) {
+                display : none;
+            }
+        }
+}
 
-    .container-img-text{
-        display: flex;
+/*================= ONE ================= */
+
+.part-one{
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+
+    .introduction-part-one{
+        display : flex;
+        flex-direction : column;
+        align-items : center;
+        gap : 20px;
+        margin : 70px 0px 0px 0px;
+
+        .part-one-blockquote{
+            h2{
+                color : black;
+            }
+        }
 
         img{
-            height: auto;
-            width : 500px;
+            width : 300px;
         }
     }
+
+}
+
+/*================= TWO ================= */
+
+.part-two{
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+
+}
+
+/*================= THREE ================= */
+
+.part-three{
     
 }
+
+
+
 
