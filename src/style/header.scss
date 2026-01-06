@@ -1,85 +1,91 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
-
-
 $title-font: "Cormorant Garamond", serif;
-$p-font: 'Inter', sans-serif;
-
+$p-font: "Inter", sans-serif;
 $title-color: #D40050;
 
-header {
-    font-size : 10px;
+/* HERO SPACE */
+.hero-space {
+  position: relative; 
+  height: 180px;      
+  display: flex;
+  justify-content: center;   
+  z-index: 9999;
+  pointer-events: none;
+}
 
-    .container-header {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
+.hero-title {
+  font-family: $title-font;
+  font-size: clamp(5rem, 10vw, 12rem);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: $title-color;
 
-        font-family: $title-font;
+  transform-origin: center top;
+  transition:
+  transform 0.15s ease-out,
+  opacity 0.2s ease-out;
+  position: fixed;
+  top: 0px;
+  left : 50%;
+  transform: translateX(-50%);
+}
 
-        margin-bottom : 50px;
+/* HEADER */
 
-        .container-title {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding : 70px 0px 4% 0px;
+.site-header {
+  position: relative;
+  z-index: 2;
+  padding-top: 2vh;
+  padding-bottom: 30px;
+}
 
-            h1 {
-                margin : 0px;
-                font-size: clamp(5rem, 8vw, 12rem);
-                color: $title-color;
-                font-weight: 400;
-                -webkit-text-stroke: 1px black;
-            }
+.container-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 
-            h2{
-                margin : 0px;
-                font-size: clamp(1.5rem, 1.8vw, 3rem);
-                font-weight: 600;
-                color : #9C9E9F;
-            }
-        }
+  font-family: $title-font;
+}
 
-        .container-nav {
-            display: flex;
-            justify-content: center;
-            width : 100%;
-            gap: 4vw;
+.container-header h2 {
+  margin: 0 0 3vh 0;
+  font-size: clamp(1.5rem, 1.8vw, 3rem);
+  font-weight: 600;
+  color: #9c9e9f;
+}
 
-            @media (max-width: 650px) {
-                flex-direction: column;
-                align-items: center;
-                gap: 2vh;
-            }
+/* NAVIGATION */
+.container-nav {
+  display: flex;
+  justify-content: center;
+  gap: 4vw;
 
-            a {
-                position: relative;
-                display: inline-block;
-                color : black;
-                cursor : pointer;
-                font-family: $p-font;
-                font-size : clamp(1.5rem, 2vw, 2.5rem);
-                font-weight : 400;
-                text-decoration: none;
+  @media (max-width: 650px) {
+    flex-direction: column;
+    gap: 2vh;
+  }
 
-                &::after {
-                    content: "";
-                    position: absolute;
-                    bottom: 0;
-                    left: 0;
-                    width: 0%;
-                    height: 1px;
-                    background-color: $title-color;
-                    transition: width 0.5s ease;
-                }
+  a {
+    position: relative;
+    font-family: $p-font;
+    font-size: clamp(1.5rem, 2vw, 2.5rem);
+    font-weight: 400;
+    color: black;
+    text-decoration: none;
 
-                &:hover::after {
-                    width: 100%;
-                }
-            }
-        }
-        
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 1px;
+      background-color: $title-color;
+      transition: width 0.4s ease;
     }
+
+    &:hover::after {
+      width: 100%;
+    }
+  }
 }

@@ -24,16 +24,29 @@ h2{
     color : $title-color;
 }
 
+h3{
+    font-family : $title-font;
+    font-weight : 400;
+    font-size : clamp(2rem, 2.5vw, 4rem);
+    text-align : center;
+}
+
 p, ul, blockquote{
     font-family : $p-font;
-    font-size : 18px;
+    font-size : clamp(1.5rem, 4vw, 2.5rem);
     font-weight : 300;
-    padding : 0px 20vw;
+    padding : 0px 10vw;
 }
 
 .tab {
   display: inline-block;
   width: 4rem;
+}
+
+.separator {
+    width: 200px;
+    height: 1px;
+    background: $title-color;
 }
 
 /*================= ZERO ================= */
@@ -67,6 +80,7 @@ p, ul, blockquote{
         gap : 20px;
         margin : 70px 0px 0px 0px;
 
+
         .part-one-blockquote{
             h2{
                 color : black;
@@ -80,19 +94,34 @@ p, ul, blockquote{
 
 }
 
+
+
 /*================= TWO ================= */
 
 .part-two{
     display : flex;
     flex-direction : column;
     align-items : center;
-
+    
+    img {
+        width : 250px;
+        height : auto;
+    }
 }
 
 /*================= THREE ================= */
 
 .part-three{
-    
+    display : flex;
+    flex-direction : column;
+    justify-content: center;
+
+    align-items: center;
+
+    img {
+        width : 200px;
+        height : auto;
+    }
 }
 
 

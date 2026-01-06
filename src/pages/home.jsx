@@ -3,6 +3,7 @@ import "../style/home.scss";
 import confreriesImg from "../assets/les-confreries.webp";
 import banniereImg from "../assets/banniere-xuclatap.png";
 import tenuesImg from "../assets/tenues.jpg"; 
+import intronisésImg from "../assets/intronisés.webp";
 
 function Home() {
   return (
@@ -19,50 +20,49 @@ function Home() {
               <h2>"Il faut que tout change pour que tout demeure"</h2>
             </div>
             <h2>LE VINAIGRE DANS SA LUMIERE</h2>
+            <div className="separator"></div>
             <p>
               <span className="tab"></span> Au travers de ce site Internet, vous allez découvrir la « Confrérie des Grands Vinaigres Xuclatap », la présentation de ses activités, les surprenants accords entre grande cuisine et grands vinaigres, ainsi que leurs caractéristiques historiques et scientifiques.
             </p>
-            <img src={banniereImg} alt="Bannière de la confrérie des grands vinaigres" />
           </div>
         </section>  
 
-        {/* ================= PART TWO ================= */}
-        <section className="part-two">
-          <div>
-            <h2>Présentation de la confrérie</h2>
-            <h3>Préambule</h3>
+        {/* ================= PART TWO and THREE================= */}
 
-            <p>
-              Pourquoi donc cet intérêt pour les grands vinaigres, alors que l’humanité, dans de multiples domaines, a utilisé le vinaigre aux fins les plus diverses et l’a trop souvent, injustement qualifié de vin aigre, parce que souvent issu de mauvais vin, destiné qu’à de mauvais usages et ignoré quand il était élaboré en grand produit gastronomique ?
-            </p>
+          <section className="part-two">
+            <img src={banniereImg} alt="Bannière de la confrérie des grands vinaigres" />
+              <h2>Présentation de la confrérie</h2>
+              <div className="separator"></div>
+              <h3>Préambule</h3>
 
-            <p>
-              Le samedi 15 décembre 2012, notre ancêtre, l’association « Xuclatap, les Amis du Vin en Vallespir » visitait la vinaigrerie de la Guinelle à Port-Vendre, Hameau de Cosprons, au-dessus du magnifique écrin de l’Anse de Paulilles aux traits grecs, qui enchâsse un bijou de Méditerranée.
-            </p>
+              <p>
+                Pourquoi donc cet intérêt pour les grands vinaigres, alors que l’humanité, dans de multiples domaines, a utilisé le vinaigre aux fins les plus diverses et l’a trop souvent, injustement qualifié de vin aigre, parce que souvent issu de mauvais vin, destiné qu’à de mauvais usages et ignoré quand il était élaboré en grand produit gastronomique ?
+              </p>
 
-            <p>
-              Au milieu des vignes, au bord d’un ruisseau, le Correc de Calells, tout simplement… Dans la nature, au milieu des vignes, trônaient des barriques de vin de Banyuls et Collioure, dans lesquelles, au rythme des vents et sous la baguette du soleil, se transmutait le mystère du vinaigre.
-            </p>
+              <p>
+                Le samedi 15 décembre 2012, notre ancêtre, l’association « Xuclatap, les Amis du Vin en Vallespir » visitait la vinaigrerie de la Guinelle à Port-Vendre, Hameau de Cosprons, au-dessus du magnifique écrin de l’Anse de Paulilles aux traits grecs, qui enchâsse un bijou de Méditerranée.
+              </p>
 
-            <p>
-              Je n’imaginais pas à quel point notre groupe se verrait prescrire par les qualités convaincantes de notre hôtesse, Maître Vinaigrière, Nathalie Lefort, une direction imprévue : celle des Grands Vinaigres.
-            </p>
+              <p>
+                Au milieu des vignes, au bord d’un ruisseau, le Correc de Calells, tout simplement… Dans la nature, au milieu des vignes, trônaient des barriques de vin de Banyuls et Collioure, dans lesquelles, au rythme des vents et sous la baguette du soleil, se transmutait le mystère du vinaigre.
+              </p>
 
-            <p>
-              Pour elle, le créateur de grands vinaigres se trouvait au cœur de la gastronomie, au point de jonction des grands vins et de la grande restauration.
-            </p>
+              <p>
+                Je n’imaginais pas à quel point notre groupe se verrait prescrire par les qualités convaincantes de notre hôtesse, Maître Vinaigrière, Nathalie Lefort, une direction imprévue : celle des Grands Vinaigres.
+              </p>
 
-            <p>
-              Nous décidions alors, de créer une confrérie œnogastronomique pour nous associer à la défense de la gastronomie au travers de la valorisation des vinaigriers traditionnels.
-            </p>
-          </div>
-        </section>
+              <p>
+                Pour elle, le créateur de grands vinaigres se trouvait au cœur de la gastronomie, au point de jonction des grands vins et de la grande restauration.
+              </p>
 
-        {/* ================= PART THREE ================= */}
-        <section className="part-three">
-          <div>
-            <h2>La naissance de la confrérie</h2>
-            <div>
+              <p>
+                Nous décidions alors, de créer une confrérie œnogastronomique pour nous associer à la défense de la gastronomie au travers de la valorisation des vinaigriers traditionnels.
+              </p>
+          </section>
+
+          {/* ================= PART THREE ================= */}
+          <section className="part-three">
+              <h2>La naissance de la confrérie</h2>
               <p>
                 Le dimanche 21 avril 2013, à 1600 m d’altitude, sur le territoire de la Commune de Prats-de-Mollo-La-Preste, au cœur du Massif du Canigou, dans le cadre chaleureux du Chalet Las Conques, est née la « Confrérie Xuclatap des Grands Vinaigres ».
               </p>
@@ -104,37 +104,7 @@ function Home() {
               <p>
                 Elle devra aussi, par la connaissance du travail des Maîtres Vinaigriers et Cuisiniers, favoriser leur rapprochement afin de réunir en toute fraternité les amis du vinaigre et de la gastronomie.
               </p>
-
-              <p>
-                « Le Repas Gastronomique des Français », reconnu par l’UNESCO, en constitue la ligne directrice (voir « Le Vinaigre en sa Lumière »).
-              </p>
-
-              <p>
-                La Confrérie des Grands Vinaigres Xuclatap appartient à la catégorie des confréries œnogastronomiques. Elle est constituée sous forme d’association française loi de 1901 (N° Préfecture Perpignan : W662006187), immatriculée sous l’identifiant SIRET 944 978 774 00015, domiciliée 34, rue Jean Jaurès, 66740 St Génis des Fontaines, France. Elle est représentée par son Président, Jean-Luc Vicens.
-              </p>
-
-              <p>
-                Elle fait partie, en France, des rares défenseurs de la cause des grands vinaigres naturels et semble être la seule à être indépendante.
-              </p>
-
-              <ul>
-                <li>Académie des Confréries du Languedoc et du Roussillon en Occitanie</li>
-                <li>Fédération des Confréries des Régions de France</li>
-                <li>Conseil Européen des Confréries Oeno-gastronomiques (CEUCO)</li>
-              </ul>
-
-              <p>
-                Elle est reconnue au « Patrimoine Culturel Immatériel en France du Ministère de la Culture ».
-              </p>
-
-              <p>
-                Elle a une vocation nationale pour fédérer des Maîtres Vinaigriers issus de la France Métropolitaine, ainsi que des Territoires et Départements d’Outremer.
-              </p>
-
-            </div>
-          </div>
-        </section>
-
+          </section>
       </main>
     </>
   );
