@@ -1,0 +1,135 @@
+$title-font: "Cormorant Garamond", serif;
+$p-font: 'Inter', sans-serif;
+
+$title-color: #D40050;
+
+
+html {
+    font-size : 10px;
+}
+
+body{
+    background-color: #ffffff;
+    margin : 0px;
+}
+
+h2{
+    font-family : $title-font;
+    font-weight : 500;
+    font-size : clamp(3rem, 3vw, 5rem);
+    text-align : center;
+    margin : 0px;
+    color : $title-color;
+}
+
+h3{
+    font-family : $title-font;
+    font-weight : 500;
+    font-size : clamp(2rem, 2.5vw, 4rem);
+    text-align : center;
+    margin : 0px;
+}
+
+p, ul, blockquote{
+    font-family : $p-font;
+    font-size : clamp(1.5rem, 4vw, 2.3rem);
+    font-weight : 300;
+    padding : 0px 15vw;
+}
+
+.tab {
+  display: inline-block;
+  width: 4rem;
+}
+
+.separator {
+    margin : 10px 0px;
+    width: 200px;
+    height: 1px;
+    background: $title-color;
+}
+
+strong {
+    font-weight : 600;
+}
+
+
+/*================= ZERO ================= */
+
+.part-zero-history {
+    display: flex;
+    flex-direction : column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    text-align: center;
+}
+
+/*================= ONE ================= */
+
+.part-one-history {
+    display : flex;
+    flex-direction: column;
+    align-items: center;
+
+    .container-antoine-cleopatre{
+        display : flex;
+        flex-direction : column;
+        justify-content: center;
+        align-items : center;
+        margin-top : 20px;
+
+        img{
+            width : clamp( 25rem, 80vw, 80rem);
+            height : auto;
+        }
+    }
+
+}
+
+/*================= TWO ================= */
+
+.part-two-history{
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+    margin : 50px 0px;
+
+    .container-text-louis-pasteur{
+        display: flex  ;
+        padding: 0px 15vw;
+        .container-louis-pasteur{
+            display : flex;
+            flex-direction : column;
+            justify-content: center;
+            align-items : center;
+            margin-top : 20px;
+            width : 50%;
+
+            img{
+                width : clamp( 15rem, 30vw, 35rem);
+                height : auto;
+            }
+        }
+
+        .container-p-louis-pasteur{
+            p{
+                padding : 0px 5vw;
+            }
+        }
+    }
+
+}
+
+/*================= THREE ================= */
+
+.part-three-history{
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+    margin : 50px 0px;
+
+    h3{
+        color : $title-color;
+    }
+}

@@ -5,7 +5,7 @@ $title-color: #D40050;
 /* HERO SPACE */
 .hero-space {
   position: relative; 
-  height: 180px;      
+  height: clamp(7rem, 18vw, 20rem);      
   display: flex;
   justify-content: center;   
   z-index: 9999;
@@ -35,7 +35,7 @@ $title-color: #D40050;
   position: relative;
   z-index: 2;
   padding-top: 2vh;
-  padding-bottom: 30px;
+  padding-bottom: 60px;
 }
 
 .container-header {
@@ -43,13 +43,13 @@ $title-color: #D40050;
   flex-direction: column;
   align-items: center;
   text-align: center;
+  gap : 5vh;
 
   font-family: $title-font;
 }
 
 .container-header h2 {
-  margin: 0 0 3vh 0;
-  font-size: clamp(1.5rem, 1.8vw, 3rem);
+  font-size: clamp(1.5rem, 3vw, 3rem);
   font-weight: 600;
   color: #9c9e9f;
 }
@@ -80,7 +80,7 @@ $title-color: #D40050;
       left: 0;
       width: 0%;
       height: 1px;
-      background-color: $title-color;
+      background-color: black;
       transition: width 0.4s ease;
     }
 

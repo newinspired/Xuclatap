@@ -1,16 +1,71 @@
-$title-font: "Cormorant", serif;
+
+$title-font: "Cormorant Garamond", serif;
+$p-font: 'Inter', sans-serif;
+
 $title-color: #D40050;
 
+html {
+    font-size : 10px;
+}
 
+body{
+    background-color: #ffffff;
+    margin : 0px;
+}
 
+h2{
+    font-family : $title-font;
+    font-weight : 600;
+    font-size : clamp(3rem, 3vw, 5rem);
+    text-align : center;
+    margin : 0px;
+    color : $title-color;
+}
 
+h3{
+    font-family : $title-font;
+    font-weight : 500;
+    font-size : clamp(2rem, 2.5vw, 4rem);
+    text-align : center;
+    margin : 0px;
+}
 
+p, ul, blockquote{
+    font-family : $p-font;
+    font-size : clamp(1.5rem, 4vw, 2.3rem);
+    font-weight : 300;
+    padding : 0px 15vw;
+}
+
+.tab {
+  display: inline-block;
+  width: 4rem;
+}
+
+.separator {
+    margin : 10px 0px;
+    width: 200px;
+    height: 1px;
+    background: $title-color;
+}
+
+strong {
+    font-weight : 600;
+}
+
+/*================= LIBRARY ================= */
 
 .library{
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+
+    h2{
+        font-size : clamp(3rem, 4vw, 7rem);
+        font-weight : 500;
+        margin-bottom : 25px;
+    }
 
     .filters-and-login {
         display: flex;
@@ -23,7 +78,19 @@ $title-color: #D40050;
             button {
                 all : unset ;
                 cursor : pointer;
+                font-family : $p-font;
+                font-size : clamp(1.5rem, 4vw, 2.3rem);
+                font-weight : 300;
             }
         }
+    }
+
+    .recipes-grid{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        
+        gap : 3rem;
+        margin-top : 50px;
     }
 }   

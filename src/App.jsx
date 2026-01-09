@@ -8,6 +8,7 @@ import Contact from "./pages/Contact.jsx";
 import RecipePage from "./pages/RecipePage.jsx";
 
 import Header from "./components/header.jsx";
+import Footer from "./components/footer.jsx";
 
 function App() {
   const [recipes, setRecipes] = useState([]);
@@ -35,6 +36,8 @@ function App() {
           element={<RecipePage recipes={recipes} />}
         />
       </Routes>
+
+      <Footer />
     </>
   );
 }

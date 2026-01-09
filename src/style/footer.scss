@@ -1,0 +1,39 @@
+
+$title-color: #D40050;
+
+$title-font: "Cormorant Garamond", serif;
+$p-font: 'Inter', sans-serif;
+
+
+footer {
+    margin : 50px 0px 0px 0px;
+    background-color : black;
+    
+    h3{
+        color : white;
+        font-size : clamp(1.5rem, 3vw, 2.5rem);
+        font-family : $title-font;
+    }
+
+    .footer-content{
+        display : flex;
+        flex-direction : column;
+        align-items : center;
+        padding : 50px 15vw 20px 15vw;
+    }
+    .nav-footer{
+        
+        nav{
+            padding-bottom : 200px;
+            a{
+                color : white;
+            }
+
+            &::after {
+            content: "";
+                background-color: white;
+
+            }
+        }
+    }
+}
