@@ -5,6 +5,7 @@ import banniereImg from "../assets/banniere-xuclatap.png";
 import tenuesImg from "../assets/tenues.jpg"; 
 import intronisésImg from "../assets/intronisés.webp";
 import barriquesImg from "../assets/barriques.jpg";
+import canigouImg from "../assets/canigo.webp";
 
 function Home() {
   return (
@@ -12,7 +13,7 @@ function Home() {
       <main className="home">
 
         <section className="part-zero">
-          <img src={confreriesImg} alt="Photo des confréries"/>
+          <img src={canigouImg} alt="Photo des confréries"/>
         </section>
 
         <section className="part-one">
