@@ -4,10 +4,23 @@ $title-color: #D40050;
 $title-font: "Cormorant Garamond", serif;
 $p-font: 'Inter', sans-serif;
 
+$color : #991144;
+
+.white-separator{
+    margin : 10px 0px;
+    width: 200px;
+    height: 1px;
+    background: white;
+    margin : 0px 15vw;
+}
+
+
 
 footer {
     margin : 50px 0px 0px 0px;
-    background-color : black;
+    background-color : $color;
+    color : white;
+    padding : 50px 0px;
     
     h3{
         color : white;
@@ -15,25 +28,17 @@ footer {
         font-family : $title-font;
     }
 
-    .footer-content{
+    .footer-introduction{
         display : flex;
         flex-direction : column;
-        align-items : center;
-        padding : 50px 15vw 20px 15vw;
     }
-    .nav-footer{
-        
-        nav{
-            padding-bottom : 200px;
-            a{
-                color : white;
-            }
 
-            &::after {
-            content: "";
-                background-color: white;
-
-            }
-        }
+    .footer-legal{
+        display: flex;
+        flex-direction: column;
+        margin-top : 30px;
+        font-family : $p-font;
+        font-size : clamp(1.2rem, 2.5vw, 1.5rem);
     }
+
 }

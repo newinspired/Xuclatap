@@ -36,6 +36,10 @@ $title-color: #D40050;
   z-index: 2;
   padding-top: 2vh;
   padding-bottom: 60px;
+
+    @media screen and (min-width: 480px) and (max-width: 1250px) {
+      padding-top: 0px;
+    }
 }
 
 .container-header {
@@ -68,7 +72,7 @@ $title-color: #D40050;
   a {
     position: relative;
     font-family: $p-font;
-    font-size: clamp(1.5rem, 2vw, 2.5rem);
+    font-size: clamp(1.5rem, 2vw, 2.7rem);
     font-weight: 400;
     color: black;
     text-decoration: none;

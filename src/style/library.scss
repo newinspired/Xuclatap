@@ -30,28 +30,7 @@ h3{
     margin : 0px;
 }
 
-p, ul, blockquote{
-    font-family : $p-font;
-    font-size : clamp(1.5rem, 4vw, 2.3rem);
-    font-weight : 300;
-    padding : 0px 15vw;
-}
 
-.tab {
-  display: inline-block;
-  width: 4rem;
-}
-
-.separator {
-    margin : 10px 0px;
-    width: 200px;
-    height: 1px;
-    background: $title-color;
-}
-
-strong {
-    font-weight : 600;
-}
 
 /*================= LIBRARY ================= */
 

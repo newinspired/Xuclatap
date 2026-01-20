@@ -1,11 +1,12 @@
 import "../style/home.scss";
 
 import confreriesImg from "../assets/les-confreries.webp";
-import banniereImg from "../assets/banniere-xuclatap.png";
+import banniereImg from "../assets/banniere-xuclatap.webp";
 import tenuesImg from "../assets/tenues.jpg"; 
-import intronisésImg from "../assets/intronisés.webp";
-import barriquesImg from "../assets/barriques.jpg";
-import canigouImg from "../assets/canigo.webp";
+import intronisésImg from "../assets/intronises.webp";
+import barriquesImg from "../assets/barriques.webp";
+import canigouImg from "../assets/canigou.webp";
+import degustationImg from "../assets/degustation.webp";
 
 function Home() {
   return (
@@ -13,8 +14,13 @@ function Home() {
       <main className="home">
 
         <section className="part-zero">
-          <img src={canigouImg} alt="Photo des confréries"/>
+          <img src={canigouImg} alt="Photo du Canigou"   fetchPriority="high" decoding="async"/>
+          <div className="description-img">
+            <p>Le massif du Canigou (Pyrénées-Orientales)</p>
+          </div>
         </section>
+
+
 
         <section className="part-one">
           <div className="introduction-part-one">
@@ -24,12 +30,28 @@ function Home() {
               <span className="tab"></span> Au travers de ce site Internet, vous allez découvrir la « Confrérie des Grands Vinaigres Xuclatap », la présentation de ses activités, les surprenants accords entre grande cuisine et grands vinaigres, ainsi que leurs caractéristiques historiques et scientifiques.
             </p>
           </div>
+
+          <section className="sticky-section">
+            <div className="sticky-image">
+              <img src={banniereImg} alt="Vinaigre Xuclatap" />
+            </div>
+
+            <div className="scroll-content">
+              <div className="scroll-img-first">
+                <img src={intronisésImg} alt="Vinaigre Xuclatap" />
+                <p>Membres de la confrerie en grand apparat</p>
+              </div>
+              <div className="scroll-img-second">
+                <img src={degustationImg} alt="Vinaigre Xuclatap" />
+                <p>Description de l'image</p>
+              </div>
+            </div>
+          </section>
         </section>  
 
         {/* ================= PART TWO ================= */}
 
           <section className="part-two">
-            <img src={banniereImg} alt="Bannière de la confrérie des grands vinaigres" />
               <h2>Présentation de la confrérie</h2>
               <div className="separator"></div>
               <h3>Préambule</h3>
@@ -77,17 +99,9 @@ function Home() {
                 Elle a été intégrée alors, comme 48° confrérie en l’Académie des Confréries du Languedoc et du Roussillon en Occitanie. Le 24 février 2020 a été publié son changement de nom en « Confrérie des Grands Vinaigres Xuclatap ».
               </p>
               <p>
-                L’amitié fraternelle, devenue confraternelle, demeure et place tous les membres de la confrérie sur pied d’égalité. Chacun doit assumer les fonctions qui lui sont confiées dans l’intérêt collectif et non en vue de l’établissement d’une supériorité hiérarchique ou honorifique. Son président a choisi le titre de <strong>Gran Animador</strong>, c’est-à-dire en grand animateur. Certains ironisent sur le titre de Grand Ventilateur !
+                L’amitié fraternelle, devenue confraternelle, demeure et place tous les membres de la confrérie sur pied d’égalité. Chacun doit assumer les fonctions qui lui sont confiées dans l’intérêt collectif et non en vue de l’établissement d’une supériorité hiérarchique ou honorifique. Son président a choisi le titre de Gran Animador, c’est-à-dire en grand animateur. Certains ironisent sur le titre de Grand Ventilateur !
               </p>
               <div className="images-part-four">
-                <div className="intronises-image">
-                  <img src={intronisésImg} alt="Intronisations des membres de la confrérie des grands vinaigres"/>
-                  <p>Membres de la confrérie en grand apparat</p>
-                </div>
-                <div className="tenues-image"> 
-                  <img src={tenuesImg} alt="Tenues de la confrérie des grands vinaigres"/>
-                  <p>Tenues : Feminine et Masculine</p>
-                </div>
               </div>
           </section>
 
@@ -98,6 +112,7 @@ function Home() {
               <blockquote>
                 " Fraterniser les grands vinaigres et vignobles afin que les cœurs se lient "
               </blockquote>
+              <div className="separator"></div>
 
               <p>
                 En français, le nom catalan « Xuclatap » (prononcer <em>choucletap</em>) se traduit par « suce bouchon ». Il rappelle l’importance décisive du bouchon dans la naissance notamment des produits fermentés alcooliquement (vin, cidre, sagarno, bière, jus de fruits divers).
