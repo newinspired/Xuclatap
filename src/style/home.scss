@@ -147,7 +147,7 @@ strong {
             p{
                 padding: 15px 0px 0px 0px;
                 margin : 0px;
-                font-weight : 400;
+                font-weight : bold;
                 font-size : clamp(1.5rem, 2.5vw, 2rem);
             }
 
@@ -225,7 +225,7 @@ strong {
     display : flex;
     justify-content : center;
     margin : 20px 17vw 150px 17vw;
-    gap : 5vw;
+    gap : 3vw;
     align-items: center;
 
     @media (max-width: 1300px) {

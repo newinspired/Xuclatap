@@ -39,15 +39,23 @@ const Library = ({ recipes, setRecipes }) => {
     setIsRecipeModalOpen(false);
   };
 
-  // Ajout d’une recette
   const handleRecipeAdded = (recipe) => {
-    setRecipes((prev) => [
-      ...prev,
-      {
-        ...recipe,
-        id: Date.now(), // ID simple
-      },
-    ]);
+    setRecipes((prev) => {
+      const updated = [
+        ...prev,
+        {
+          ...recipe,
+          id: Date.now(),
+        },
+      ];
+
+      localStorage.setItem(
+        "xuclatap_recipes",
+        JSON.stringify(updated)
+      );
+
+      return updated;
+    });
   };
 
   return (

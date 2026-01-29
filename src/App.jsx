@@ -1,11 +1,14 @@
 import { Routes, Route } from "react-router-dom";
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { RECIPES } from "../backend/data/recipes";
+
 
 import Home from "./pages/Home.jsx";
 import History from "./pages/History.jsx";
 import Library from "./pages/Library.jsx";
 import Contact from "./pages/Contact.jsx";
-import RecipePage from "./pages/RecipePage.jsx";
+import RecipePage from "./components/RecipePage.jsx";
+
 
 import Header from "./components/header.jsx";
 import Footer from "./components/footer.jsx";
@@ -13,12 +16,26 @@ import Footer from "./components/footer.jsx";
 function App() {
   const [recipes, setRecipes] = useState([]);
 
+  useEffect(() => {
+    const storedRecipes = localStorage.getItem("xuclatap_recipes");
+
+    if (storedRecipes) {
+      setRecipes(JSON.parse(storedRecipes));
+    } else {
+      setRecipes(RECIPES);
+      localStorage.setItem(
+        "xuclatap_recipes",
+        JSON.stringify(RECIPES)
+      );
+    }
+  }, []);
+
   return (
     <>
       <Header />
 
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/" element={<Home />} /> 
         <Route path="/histoire" element={<History />} />
         <Route
           path="/bibliotheque"

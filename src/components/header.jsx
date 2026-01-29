@@ -1,40 +1,54 @@
 import "../style/header.scss";
-import { Link } from "react-router-dom";
 import { useEffect, useRef } from "react";
+import { Link, useLocation } from "react-router-dom";
 
-const Header = () => {
+const Header = ({ animateTitle = false }) => {
   const titleRef = useRef(null);
+  const location = useLocation();
+  const isHome = location.pathname === "/";
 
-  useEffect(() => {
-    const handleScroll = () => {
-      const scrollY = window.scrollY;
+ useEffect(() => {
+  if (!isHome) return;
 
-      const scale = Math.max(0.4, 1 - scrollY / 600);
-      const translateY = Math.min(scrollY * 0.1, 180);
-      const opacity = scrollY > 650 ? 0 : 1;
+  const handleScroll = () => {
+    const scrollY = window.scrollY;
 
-      if (titleRef.current) {
-        titleRef.current.style.transform = `
-          translateX(-50%)
-          translateY(${translateY}px)
-          scale(${scale})
-        `;
-        titleRef.current.style.opacity = opacity;
-      }
-    };
+    const scale = Math.max(0.4, 1 - scrollY / 600);
+    const translateY = Math.min(scrollY * 0.1, 180);
+    const opacity = scrollY > 650 ? 0 : 1;
 
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+    if (titleRef.current) {
+      titleRef.current.style.transform = `
+        translateX(-50%)
+        translateY(${translateY}px)
+        scale(${scale})
+      `;
+      titleRef.current.style.opacity = opacity;
+    }
+  };
+
+  window.addEventListener("scroll", handleScroll);
+  return () => window.removeEventListener("scroll", handleScroll);
+}, [isHome]);
 
   return (
     <>
-      {/* HERO SPACE */}
+      {isHome && (
       <div className="hero-space">
         <h1 ref={titleRef} className="hero-title">
           XUCLATAP
         </h1>
       </div>
+    )}
+
+    {/* Titre normal sur les autres pages */}
+    {!isHome && (
+      <div className="hero-space">
+        <h1 className="hero-title static-title">
+          XUCLATAP
+        </h1>
+      </div>
+    )}
 
       {/* HEADER NORMAL */}
       <header className="site-header">
