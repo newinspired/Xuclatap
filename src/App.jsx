@@ -6,7 +6,7 @@ import { RECIPES } from "../backend/data/recipes";
 import Home from "./pages/Home.jsx";
 import History from "./pages/History.jsx";
 import Library from "./pages/Library.jsx";
-import Contact from "./pages/Contact.jsx";
+import Evenement from "./pages/Evenement.jsx";
 import RecipePage from "./components/RecipePage.jsx";
 
 
@@ -46,7 +46,7 @@ function App() {
             />
           }
         />
-        <Route path="/contact" element={<Contact />} />
+        <Route path="/Evenement" element={<Evenement />} />
 
         <Route
           path="/recette/:id"

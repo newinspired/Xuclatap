@@ -128,6 +128,8 @@ const History = () => {
                         Pour l’élaboration naturelle et traditionnelle du vinaigre :
                     </h3>
 
+                    <div className="separator"></div>
+
                     <ul>
                     <li>
                         Utilisation exclusive de la méthode orléanaise avec fermentation,

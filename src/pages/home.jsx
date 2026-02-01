@@ -43,7 +43,7 @@ function Home() {
               </div>
               <div className="scroll-img-second">
                 <img src={degustationImg} alt="Vinaigre Xuclatap" />
-                <p>Description de l'image</p>
+                <p>Nos dégustations de vinaigre</p>
               </div>
             </div>
           </section>
@@ -124,20 +124,19 @@ function Home() {
                   <p>
                     En portant un bouchon en sautoir, chaque membre de la confrérie permet le débouchage d’une barrique et favorise la naissance du vinaigre.
                   </p>
-
-                  <p>
-                    La « Confrérie des Grands Vinaigres Xuclatap » agira donc pour faire apprécier à leur juste valeur les qualités des grands vinaigres et faire connaître le mystère de leur origine par la transformation traditionnelle par la nature des grands vins dont ils sont issus, ainsi qu’à ce jour des autres produits permettant de manière traditionnelle la production de vinaigre.
-                  </p>
-
-                  <p>
-                    Elle devra aussi, par la connaissance du travail des Maîtres Vinaigriers et Cuisiniers, favoriser leur rapprochement afin de réunir en toute fraternité les amis du vinaigre et de la gastronomie.
-                  </p>
                 </div>
                 <div className="image-part-five">
                     <img src={tenuesImg} alt=""/>
                     <p>Tenues hommes et femmes</p>
                 </div>
               </div>
+                  <p>
+                    La « Confrérie des Grands Vinaigres Xuclatap » agira donc pour faire apprécier à leur juste valeur les qualités des grands vinaigres et faire connaître le mystère de leur origine par la transformation traditionnelle par la nature des grands vins dont ils sont issus, ainsi qu’à ce jour des autres produits permettant de manière traditionnelle la production de vinaigre.
+                  </p>
+                  <p>
+                    Elle devra aussi, par la connaissance du travail des Maîtres Vinaigriers et Cuisiniers, favoriser leur rapprochement afin de réunir en toute fraternité les amis du vinaigre et de la gastronomie.
+                  </p>
+  
           </section>
       </main>
     </>

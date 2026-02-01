@@ -21,18 +21,19 @@ const RecipePage = ({ recipes }) => {
   return (
     <section className="recipe-page">
       <button className="back-button" onClick={() => navigate("/bibliotheque")}>
-        ← Retour
+        Retourer à la bibliothèque
       </button>
+      <div className="recipe-page-container-image">
+        <h2>{recipe.title}</h2>
 
-      <h1>{recipe.title}</h1>
-
-      {recipe.image && (
-        <img
-          src={recipe.image}
-          alt={recipe.title}
-          className="recipe-image"
-        />
-      )}
+        {recipe.image && (
+          <img
+            src={recipe.image}
+            alt={recipe.title}
+            className="recipe-image"
+          />
+        )}
+      </div>
 
       <div className="recipe-content">
 

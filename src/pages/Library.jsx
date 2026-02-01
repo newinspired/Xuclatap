@@ -5,14 +5,21 @@ import LoginModal from "../components/modal-login.jsx";
 import RecipeModal from "../components/modal-recipes.jsx";
 
 const Library = ({ recipes, setRecipes }) => {
-  // Auth state
+
+  const [activeFilter, setActiveFilter] = useState("tous");
+
+  const filteredRecipes =
+  activeFilter === "tous"
+    ? recipes
+    : recipes.filter(
+        (recipe) => recipe.type === activeFilter
+      );
+
   const [isAuthenticated, setIsAuthenticated] = useState(false);
 
-  // Modals
   const [isLoginOpen, setIsLoginOpen] = useState(false);
   const [isRecipeModalOpen, setIsRecipeModalOpen] = useState(false);
 
-  // Vérifie le token au chargement
   useEffect(() => {
     const token = localStorage.getItem("xuclatap_token");
     if (token) {
@@ -64,13 +71,30 @@ const Library = ({ recipes, setRecipes }) => {
 
       <div className="filters-and-login">
         <div className="filters">
-          <button>Tous</button>
-          <button>Entrées</button>
-          <button>Plats</button>
-          <button>Fromages</button>
-          <button>Desserts</button>
-          <button>Cocktails</button>
-          <button>Vins</button>
+          <button onClick={() => setActiveFilter("tous")}>
+            Tous
+          </button>
+          <button onClick={() => setActiveFilter("entree")}>
+            Entrées
+          </button>
+          <button onClick={() => setActiveFilter("plat")}>
+            Plats
+          </button>
+          <button onClick={() => setActiveFilter("fromage")}>
+            Fromages
+          </button>
+          <button onClick={() => setActiveFilter("dessert")}>
+            Desserts
+          </button>
+          <button onClick={() => setActiveFilter("cocktail")}>
+            Cocktails
+          </button>
+          <button onClick={() => setActiveFilter("vin")}>
+            Vins
+          </button>
+          <button onClick={() => setActiveFilter("sauce")}>
+            Sauces
+          </button>
         </div>
 
         {!isAuthenticated ? (
@@ -96,7 +120,7 @@ const Library = ({ recipes, setRecipes }) => {
       </div>
 
       <div className="recipes-grid">
-        {recipes.map((recipe) => (
+        {filteredRecipes.map((recipe) => (
           <div key={recipe.id} className="recipe-card">
             <Link to={`/recette/${recipe.id}`}>
               {recipe.image && (

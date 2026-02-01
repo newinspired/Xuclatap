@@ -1,6 +1,6 @@
 
 
-const Contact = () => {
+const Evenement = () => {
     return (
         <div>
             <h1>Contact Page</h1>
@@ -10,6 +10,6 @@ const Contact = () => {
 
 }
 
-export default Contact;
+export default Evenement;
 
              

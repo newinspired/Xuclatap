@@ -28,6 +28,7 @@ h3{
     font-size : clamp(2rem, 2.5vw, 4rem);
     text-align : center;
     margin : 0px;
+    padding : 0px 15vw;
 }
 
 
@@ -45,7 +46,7 @@ h3{
     flex-direction : column;
     justify-content: center;
     align-items: center;
-    margin-top: 50px;
+    margin: 50px 0px 30px 0px;
     text-align: center;
 }
 
@@ -61,7 +62,7 @@ h3{
         flex-direction : column;
         justify-content: center;
         align-items : center;
-        margin-top : 20px;
+        margin-top : 50px;
 
         img{
             width : clamp( 25rem, 80vw, 80rem);
@@ -77,11 +78,21 @@ h3{
     display : flex;
     flex-direction : column;
     align-items : center;
-    margin : 50px 0px;
+    margin-bottom : 5vh;
+
+    h2{
+        margin-top : 5vh;
+    }
 
     .container-text-louis-pasteur{
         display: flex  ;
         padding: 0px 15vw;
+
+        @media (max-width: 768px) {
+            flex-direction: column;
+            align-items: center;
+        }
+
         .container-louis-pasteur{
             display : flex;
             flex-direction : column;
@@ -112,9 +123,13 @@ h3{
     display : flex;
     flex-direction : column;
     align-items : center;
-    margin : 50px 0px;
+
+    h2{
+        margin-top : 5vh;
+    }
 
     h3{
         color : $title-color;
+        margin-top : 5vh;
     }
 }

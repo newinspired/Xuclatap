@@ -6,9 +6,13 @@ const Header = ({ animateTitle = false }) => {
   const titleRef = useRef(null);
   const location = useLocation();
   const isHome = location.pathname === "/";
+  const isDesktop = window.matchMedia("(min-width: 768px)").matches;
 
  useEffect(() => {
   if (!isHome) return;
+
+  const mediaQuery = window.matchMedia("(min-width: 768px)");
+  if (!mediaQuery.matches) return;
 
   const handleScroll = () => {
     const scrollY = window.scrollY;
@@ -33,13 +37,21 @@ const Header = ({ animateTitle = false }) => {
 
   return (
     <>
-      {isHome && (
-      <div className="hero-space">
-        <h1 ref={titleRef} className="hero-title">
-          XUCLATAP
-        </h1>
-      </div>
-    )}
+      {isHome && isDesktop && (
+        <div className="hero-space">
+          <h1 ref={titleRef} className="hero-title">
+            XUCLATAP
+          </h1>
+        </div>
+      )}
+
+      {isHome && !isDesktop && (
+        <div className="hero-space">
+          <h1 className="hero-title static-title">
+            XUCLATAP
+          </h1>
+        </div>
+      )}
 
     {/* Titre normal sur les autres pages */}
     {!isHome && (

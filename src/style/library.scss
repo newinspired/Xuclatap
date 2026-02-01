@@ -41,29 +41,54 @@ h3{
 .library{
     display: flex;
     justify-content: center;
-    align-items: center;
     flex-direction: column;
+    align-items: center;
 
     h2{
         font-size : clamp(3rem, 4vw, 7rem);
         font-weight : 500;
-        margin-bottom : 25px;
+        margin : 5vh 0px;
     }
 
     .filters-and-login {
         display: flex;
-        gap : 2rem;
+        gap : 3vw;
 
-        .filters{
+        .filters {
             display: flex;
-            gap: 4rem;
+            gap: 3vw;
+
+            @media (max-width: 680px) {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+            }
 
             button {
-                all : unset ;
-                cursor : pointer;
-                font-family : $p-font;
-                font-size: clamp(1.5rem, 2vw, 2.7rem);
-                font-weight : 400;
+                position: relative;
+                background: none;
+                border: none;
+                cursor: pointer;
+
+                font-family: $p-font;
+                font-size: clamp(1.4rem, 2vw, 2.2rem);
+                font-weight: 400;
+                color: black;
+                padding: 0;
+
+                &::after {
+                content: "";
+                position: absolute;
+                bottom: -2px;
+                left: 0;
+                width: 0%;
+                height: 1px;
+                background-color: black;
+                transition: width 0.4s ease;
+                }
+
+                &:hover::after {
+                width: 100%;
+                }
             }
         }
     }
@@ -74,7 +99,18 @@ h3{
         gap: 2vw;
         margin: 70px 0px;
         justify-items: center;
-        padding : 0px 15vw;
+
+        @media (max-width: 1400px) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        @media (max-width: 768px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (max-width: 680px) {
+            grid-template-columns: repeat(1, 1fr);
+        }
 
             .recipe-card{
                 display: flex;
@@ -103,14 +139,19 @@ h3{
                     align-items: center;
                     border-radius: 15px;
                     height : auto;
-                    width : clamp(10rem, 15vw, 30rem);
+                    width : clamp(25rem, 25vw, 30rem);
                     height : 200px;
-                    object-fit: cover;
+                    object-fit: cover; 
                 }
             }
     }
     .recipe-page{
         width : 80%;
         margin-bottom : 50px;
+
+        img {
+            width : 100px;
+            height : auto;
+        }
     }
 }   
