@@ -2,11 +2,11 @@ import "../style/home.scss";
 
 import confreriesImg from "../assets/les-confreries.webp";
 import banniereImg from "../assets/banniere-xuclatap.webp";
-import tenuesImg from "../assets/tenues.jpg"; 
 import intronisésImg from "../assets/intronises.webp";
 import barriquesImg from "../assets/barriques.webp";
 import canigouImg from "../assets/canigou.webp";
 import degustationImg from "../assets/degustation.webp";
+import tenuesImg from "../assets/tenues.webp";
 
 function Home() {
   return (
@@ -52,10 +52,8 @@ function Home() {
         {/* ================= PART TWO ================= */}
 
           <section className="part-two">
-              <h2>Présentation de la confrérie</h2>
+              <h2>PRESENTATION DE LA CONFRERIE</h2>
               <div className="separator"></div>
-              <h3>Préambule</h3>
-
               <p>
                 <span className="tab"></span> Pourquoi donc cet intérêt pour les grands vinaigres, alors que l’humanité, dans de multiples domaines, a utilisé le vinaigre aux fins les plus diverses et l’a trop souvent, injustement qualifié de vin aigre, parce que souvent issu de mauvais vin, destiné qu’à de mauvais usages et ignoré quand il était élaboré en grand produit gastronomique ?
               </p>
@@ -90,7 +88,7 @@ function Home() {
           {/* ================= PART FOUR ================= */}
 
           <section className="part-four">
-              <h2>La naissance de la confrérie</h2>
+              <h2>LA NAISSANCE DE LA CONFRERIE</h2>
               <div className="separator"></div>
               <p>
                 Le dimanche 21 avril 2013, à 1600 m d’altitude, sur le territoire de la Commune de Prats-de-Mollo-La-Preste, au cœur du Massif du Canigou, dans le cadre chaleureux du Chalet Las Conques, est née la « Confrérie Xuclatap des Grands Vinaigres ».
@@ -113,26 +111,33 @@ function Home() {
                 " Fraterniser les grands vinaigres et vignobles afin que les cœurs se lient "
               </blockquote>
               <div className="separator"></div>
+              <div className="content-part-five">
+                <div className="container-text-part-five">
+                  <p>
+                    En français, le nom catalan « Xuclatap » (prononcer <em>choucletap</em>) se traduit par « suce bouchon ». Il rappelle l’importance décisive du bouchon dans la naissance notamment des produits fermentés alcooliquement (vin, cidre, sagarno, bière, jus de fruits divers).
+                  </p>
 
-              <p>
-                En français, le nom catalan « Xuclatap » (prononcer <em>choucletap</em>) se traduit par « suce bouchon ». Il rappelle l’importance décisive du bouchon dans la naissance notamment des produits fermentés alcooliquement (vin, cidre, sagarno, bière, jus de fruits divers).
-              </p>
+                  <p>
+                    Il n’existe de ces grands produits fermentés que si le récipient est bien bouché. Mais il ne peut naître de grand vinaigre que si le récipient est bien débouché. C’est cela l’œuvre symbolique de notre Confrérie.
+                  </p>
 
-              <p>
-                Il n’existe de ces grands produits fermentés que si le récipient est bien bouché. Mais il ne peut naître de grand vinaigre que si le récipient est bien débouché. C’est cela l’œuvre symbolique de notre Confrérie.
-              </p>
+                  <p>
+                    En portant un bouchon en sautoir, chaque membre de la confrérie permet le débouchage d’une barrique et favorise la naissance du vinaigre.
+                  </p>
 
-              <p>
-                En portant un bouchon en sautoir, chaque membre de la confrérie permet le débouchage d’une barrique et favorise la naissance du vinaigre.
-              </p>
+                  <p>
+                    La « Confrérie des Grands Vinaigres Xuclatap » agira donc pour faire apprécier à leur juste valeur les qualités des grands vinaigres et faire connaître le mystère de leur origine par la transformation traditionnelle par la nature des grands vins dont ils sont issus, ainsi qu’à ce jour des autres produits permettant de manière traditionnelle la production de vinaigre.
+                  </p>
 
-              <p>
-                La « Confrérie des Grands Vinaigres Xuclatap » agira donc pour faire apprécier à leur juste valeur les qualités des grands vinaigres et faire connaître le mystère de leur origine par la transformation traditionnelle par la nature des grands vins dont ils sont issus, ainsi qu’à ce jour des autres produits permettant de manière traditionnelle la production de vinaigre.
-              </p>
-
-              <p>
-                Elle devra aussi, par la connaissance du travail des Maîtres Vinaigriers et Cuisiniers, favoriser leur rapprochement afin de réunir en toute fraternité les amis du vinaigre et de la gastronomie.
-              </p>
+                  <p>
+                    Elle devra aussi, par la connaissance du travail des Maîtres Vinaigriers et Cuisiniers, favoriser leur rapprochement afin de réunir en toute fraternité les amis du vinaigre et de la gastronomie.
+                  </p>
+                </div>
+                <div className="image-part-five">
+                    <img src={tenuesImg} alt=""/>
+                    <p>Tenues hommes et femmes</p>
+                </div>
+              </div>
           </section>
       </main>
     </>

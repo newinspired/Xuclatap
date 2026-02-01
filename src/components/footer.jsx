@@ -5,7 +5,6 @@ const Footer = () => {
   return (
     <footer className="site-footer">
       
-      {/* Texte institutionnel */}
       <div className="footer-introduction">
         <p>
           Venez avec nous, sans attendre, en utilisant nos recettes,

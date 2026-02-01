@@ -30,6 +30,10 @@ h3{
     margin : 0px;
 }
 
+.login-button {
+    display: none;
+}
+
 
 
 /*================= LIBRARY ================= */
@@ -58,18 +62,55 @@ h3{
                 all : unset ;
                 cursor : pointer;
                 font-family : $p-font;
-                font-size : clamp(1.5rem, 4vw, 2.3rem);
-                font-weight : 300;
+                font-size: clamp(1.5rem, 2vw, 2.7rem);
+                font-weight : 400;
             }
         }
     }
 
-    .recipes-grid{
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        
-        gap : 3rem;
-        margin-top : 50px;
+    .recipes-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2vw;
+        margin: 70px 0px;
+        justify-items: center;
+        padding : 0px 15vw;
+
+            .recipe-card{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width : 100%;
+                gap : 15px;
+                align-items: flex-start;
+
+                a {
+                    text-decoration: none;
+                    color: inherit;
+                    font-family : $p-font;
+                    color : black;
+                    width : 100%;
+                    font-size: clamp(1rem, 1vw, 1.5rem);
+                }
+
+                h4{
+                    margin-left : 5px;
+                }
+
+                img{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    border-radius: 15px;
+                    height : auto;
+                    width : clamp(10rem, 15vw, 30rem);
+                    height : 200px;
+                    object-fit: cover;
+                }
+            }
+    }
+    .recipe-page{
+        width : 80%;
+        margin-bottom : 50px;
     }
 }   

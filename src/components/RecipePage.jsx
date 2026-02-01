@@ -35,25 +35,32 @@ const RecipePage = ({ recipes }) => {
       )}
 
       <div className="recipe-content">
-        <p><strong>Catégorie :</strong> {recipe.category}</p>
+
+        {recipe.information && (
+          <>
+            <h3>Information</h3>
+            <p>{recipe.information}</p>
+          </>
+        )}
 
         <h3>Ingrédients</h3>
-        <p>{recipe.ingredients}</p>
+        <p className="ingredients">{recipe.ingredients}</p>
 
         <h3>Préparation</h3>
         <p>{recipe.preparation}</p>
 
-        {recipe.dressing && (
+        {recipe.service && (
           <>
-            <h3>Dressage</h3>
-            <p>{recipe.dressing}</p>
+            <h3>Service</h3>
+            <p>{recipe.service}</p>
           </>
         )}
 
-        {recipe.author && (
-          <p className="recipe-author">
-            <strong>Recette par :</strong> {recipe.author}
-          </p>
+        {recipe.dressage && (
+          <>
+            <h3>Dressage</h3>
+            <p>{recipe.dressage}</p>
+          </>
         )}
       </div>
     </section>
