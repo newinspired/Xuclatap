@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 import { RECIPES } from "../backend/data/recipes";
 
 
-import Home from "./pages/Home.jsx";
+import Home from "./pages/home.jsx";
 import History from "./pages/History.jsx";
 import Library from "./pages/Library.jsx";
 import Contact from "./pages/Contact.jsx";
