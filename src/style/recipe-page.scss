@@ -25,7 +25,7 @@ $p-font: 'Inter', sans-serif;
 
     &:hover{
       cursor : pointer;
-      background-color : darken($color, 20%);
+      background-color: color.adjust($color, $lightness: -20%);
     }
   }
 
