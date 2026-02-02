@@ -4,6 +4,10 @@ $color : #ac1e44;
 $title-font: "Cormorant Garamond", serif;
 $p-font: 'Inter', sans-serif;
 
+ul li{
+    margin-bottom: 2rem;
+}
+
 .recipe-page {
   display : flex;
   flex-direction : column;
@@ -25,14 +29,13 @@ $p-font: 'Inter', sans-serif;
 
     &:hover{
       cursor : pointer;
-      background-color: color.adjust($color, $lightness: -20%);
+      filter: brightness(0.8);
     }
   }
 
   .recipe-page-container-image {
     display: flex;
     justify-content: center;
-    justify-content : space-evenly;
     align-items: center;
     margin-bottom : 2rem;
     padding : 0px;
@@ -47,6 +50,7 @@ $p-font: 'Inter', sans-serif;
     h2{
       margin: 0px 2vw;
       padding : 0;
+      max-width : 500px;
     }
 
     img{
@@ -54,10 +58,27 @@ $p-font: 'Inter', sans-serif;
     }
   }
 
+  .ingredients {
+    text-align: left;
+    display: inline-block;
+    margin-left : 2vw;
+  }
+
+  .preparation {
+    text-align: left;
+    display: inline-block;
+    margin-bottom: 2rem;
+    margin-left : 2vw;
+  }
+
   .recipe-content {
     display: flex;
     flex-direction: column;
     justify-content: center;
+
+    p{
+      text-align: left;
+    }
   }
   
     img{

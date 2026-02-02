@@ -41,4 +41,39 @@ footer {
         font-size : clamp(1.2rem, 2.5vw, 1.5rem);
     }
 
+    .music-toggle{
+        display : flex;
+        margin : 0px 15vw;
+        gap : 3vw;
+        align-items: center;
+
+            p{
+                font-family : $p-font;
+                font-size : clamp(1.5rem, 2.5vw, 2.5rem);
+                padding: 0px;
+            }
+
+            button{
+                all: unset;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin : 0px;
+                background-color: white;
+                color : $color;
+                padding : 0px;
+                border-radius: 25px;
+                line-height: 1;  
+                font-size: 1.5rem;
+                height : 40px!important;
+                width : 40px!important;
+                
+
+                &:hover{
+                    cursor : pointer;
+                }
+            }
+    }
+
+
 }

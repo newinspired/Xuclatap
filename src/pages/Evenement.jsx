@@ -1,10 +1,14 @@
-
+import "../style/evenement.scss";
 
 const Evenement = () => {
     return (
-        <div>
-            <h1>Contact Page</h1>
-            <p>This is the contact page content.</p>
+        <div className="container-information-evenement">
+            <p>Aucun événement n’est prévu pour le moment.</p>
+
+            <p>Cette page sera mise à jour dès que de nouveaux événements seront annoncés.
+            Nous vous informerons ici des prochaines dates et actualités.</p>
+
+            <p>À très bientôt.</p>
         </div>
     );
 

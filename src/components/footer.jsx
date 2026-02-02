@@ -1,5 +1,6 @@
 import "../style/footer.scss";
 import { Link } from "react-router-dom";
+import MusicToggle from "./music-toggle.jsx";
 
 const Footer = () => {
   return (
@@ -34,6 +35,8 @@ const Footer = () => {
           © {new Date().getFullYear()} Confrérie des Grands Vinaigres Xuclatap
         </p>
       </div>
+
+      <MusicToggle />
 
     </footer>
   );

@@ -87,10 +87,15 @@ h3{
     .container-text-louis-pasteur{
         display: flex  ;
         padding: 0px 15vw;
+        gap : 2vw;
 
         @media (max-width: 768px) {
             flex-direction: column;
             align-items: center;
+        }
+
+        p {
+            padding : 0px;
         }
 
         .container-louis-pasteur{

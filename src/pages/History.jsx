@@ -124,9 +124,9 @@ const History = () => {
                         En conclusion, soyez prudents en faisant confiance aux Maîtres Vinaigriers qui présenteront en leur boutique l’affiche nominative, portant l’année en cours, indiquant qu’ils ont pris l’engagement suivant : 
                     </p>
 
-                    <h3>
+                    <h2>
                         Pour l’élaboration naturelle et traditionnelle du vinaigre :
-                    </h3>
+                    </h2>
 
                     <div className="separator"></div>
 

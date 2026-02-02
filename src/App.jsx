@@ -46,7 +46,7 @@ function App() {
             />
           }
         />
-        <Route path="/Evenement" element={<Evenement />} />
+        <Route path="/evenement" element={<Evenement />} />
 
         <Route
           path="/recette/:id"

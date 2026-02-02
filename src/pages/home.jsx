@@ -112,6 +112,10 @@ function Home() {
               </blockquote>
               <div className="separator"></div>
               <div className="content-part-five">
+                <div className="image-part-five">
+                  <img src={tenuesImg} alt=""/>
+                  <p>Tenues hommes et femmes</p>
+                </div>
                 <div className="container-text-part-five">
                   <p>
                     En français, le nom catalan « Xuclatap » (prononcer <em>choucletap</em>) se traduit par « suce bouchon ». Il rappelle l’importance décisive du bouchon dans la naissance notamment des produits fermentés alcooliquement (vin, cidre, sagarno, bière, jus de fruits divers).
@@ -124,10 +128,6 @@ function Home() {
                   <p>
                     En portant un bouchon en sautoir, chaque membre de la confrérie permet le débouchage d’une barrique et favorise la naissance du vinaigre.
                   </p>
-                </div>
-                <div className="image-part-five">
-                    <img src={tenuesImg} alt=""/>
-                    <p>Tenues hommes et femmes</p>
                 </div>
               </div>
                   <p>

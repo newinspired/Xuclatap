@@ -37,18 +37,21 @@ const RecipePage = ({ recipes }) => {
 
       <div className="recipe-content">
 
-        {recipe.information && (
-          <>
-            <h3>Information</h3>
-            <p>{recipe.information}</p>
-          </>
-        )}
-
         <h3>Ingrédients</h3>
-        <p className="ingredients">{recipe.ingredients}</p>
+        <ul className="ingredients">
+          {recipe.ingredients.split("\n").map((ingredient, index) => (
+            <li key={index}>{ingredient}</li>
+          ))}
+        </ul>
 
         <h3>Préparation</h3>
-        <p>{recipe.preparation}</p>
+        <ul className="preparation">
+          {recipe.preparation
+            .split(". ")
+            .map((step, index) => (
+              <li key={index}>{step.trim()}</li>
+            ))}
+        </ul>
 
         {recipe.service && (
           <>
@@ -61,6 +64,14 @@ const RecipePage = ({ recipes }) => {
           <>
             <h3>Dressage</h3>
             <p>{recipe.dressage}</p>
+          </>
+        )}
+
+        
+        {recipe.information && (
+          <>
+            <h3>Information</h3>
+            <p>{recipe.information}</p>
           </>
         )}
       </div>
