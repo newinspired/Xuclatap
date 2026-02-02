@@ -71,7 +71,7 @@ const Header = ({ animateTitle = false }) => {
             <Link to="/">Accueil</Link>
             <Link to="/histoire">Les mystères du vinaigre</Link>
             <Link to="/bibliotheque">Bibliothèque de recettes</Link>
-            <Link to="/evenement">Événement</Link>
+            <Link to="/evenement">Événements</Link>
           </nav>
         </div>
       </header>
