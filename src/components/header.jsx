@@ -1,6 +1,6 @@
 import "../style/header.scss";
 import { useEffect, useRef } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 
 const Header = ({ animateTitle = false }) => {
   const titleRef = useRef(null);
@@ -68,10 +68,34 @@ const Header = ({ animateTitle = false }) => {
           <h2>CONFRERIE DES GRANDS VINAIGRES</h2>
 
           <nav className="container-nav">
-            <Link to="/">Accueil</Link>
-            <Link to="/histoire">Les mystères du vinaigre</Link>
-            <Link to="/bibliotheque">Bibliothèque de recettes</Link>
-            <Link to="/evenement">Événements</Link>
+            <NavLink
+              to="/"
+              end
+              className={({ isActive }) => (isActive ? "active" : "")}
+            >
+              Accueil
+            </NavLink>
+
+            <NavLink
+              to="/histoire"
+              className={({ isActive }) => (isActive ? "active" : "")}
+            >
+              Les mystères du vinaigre
+            </NavLink>
+
+            <NavLink
+              to="/bibliotheque"
+              className={({ isActive }) => (isActive ? "active" : "")}
+            >
+              Bibliothèque de recettes
+            </NavLink>
+
+            <NavLink
+              to="/evenement"
+              className={({ isActive }) => (isActive ? "active" : "")}
+            >
+              Événements
+            </NavLink>
           </nav>
         </div>
       </header>

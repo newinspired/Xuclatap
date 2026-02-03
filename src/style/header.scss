@@ -83,6 +83,11 @@ $title-color: #D40050;
     color: black;
     text-decoration: none;
 
+    
+  &.active {
+    font-weight: 600;
+  }
+
     &::after {
       content: "";
       position: absolute;

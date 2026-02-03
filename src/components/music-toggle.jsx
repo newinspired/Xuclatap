@@ -8,7 +8,7 @@ const MusicToggle = () => {
   const toggleMusic = () => {
     if (!audioRef.current) return;
 
-     audioRef.current.volume = 0.05;
+     audioRef.current.volume = 0.3;
 
     if (isPlaying) {
       audioRef.current.pause();

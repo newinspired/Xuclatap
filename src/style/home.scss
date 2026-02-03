@@ -54,7 +54,7 @@ p, ul{
 }
 
 strong {
-    font-weight : 600;
+    font-weight : 500 !important;
 }
 
 /*================= ZERO ================= */
@@ -75,8 +75,7 @@ strong {
 
             p{
                 margin-top : 10px;
-                font-size : clamp(1.5rem, 2.5vw, 2rem);
-                font-weight : 600;
+                font-size : clamp(1.5rem, 2.2vw, 2.2rem);
             }
         }
 
@@ -147,8 +146,9 @@ strong {
             p{
                 padding: 10px 0px 0px 5px;
                 margin : 0px;
-                font-weight : bold;
-                font-size : clamp(1.5rem, 2.5vw, 2rem);
+                font-weight : 600;
+                font-size : clamp(1.5rem, 2.7vw, 2.7rem);
+                font-family: $title-font;
             }
 
             img{
@@ -232,12 +232,24 @@ strong {
         flex-direction : column;
     }
 
+    .part-three-img{
+        display : flex;
+        flex-direction : column;
 
-    img {
-        width : clamp( 25rem, 25vw, 40rem);
-        height : auto;
+            img {
+                width : clamp( 25rem, 25vw, 40rem);
+                height : auto;
+            }
+
+            p{
+                font-family : $title-font; 
+                padding: 10px 0px 0px 5px;
+                margin : 0px;
+                font-weight : 600;
+                font-size : clamp(1.5rem, 2.5vw, 2.5rem);
+            }
     }
-
+    
     p{
         padding : 0px;
     }
@@ -332,10 +344,11 @@ strong {
             align-items: center;
 
             p {
-                padding : 15px 0px 0px 0px;
+                font-family : $title-font; 
+                padding: 10px 0px 0px 5px;
                 margin : 0px;
-                font-weight : bold;
-                font-size: clamp(1.5rem, 2.5vw, 2rem);
+                font-weight : 600;
+                font-size : clamp(1.5rem, 2.5vw, 2.5rem);
             }
 
             img{

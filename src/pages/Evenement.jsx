@@ -3,12 +3,12 @@ import "../style/evenement.scss";
 const Evenement = () => {
     return (
         <div className="container-information-evenement">
-            <p>Aucun événement n’est prévu pour le moment.</p>
+            <h2>Assemblée Générale</h2>
+            <div className="separator"></div>
 
-            <p>Cette page sera mise à jour dès que de nouveaux événements seront annoncés.
-            Nous vous informerons ici des prochaines dates et actualités.</p>
+            <p>La Confrérie des Grands Vinaigres Xuclatap a le plaisir de vous convier à son Assemblée Générale, qui se tiendra le <span className="strong">23 février 2026</span> à 18h, au <span className="strong">Mas Pujol à Fourques</span>, notre siège historique.</p>
+            <p>Un moment privilégié de rencontre, d’échanges et de perspectives autour de la vie de la confrérie.</p>
 
-            <p>À très bientôt.</p>
         </div>
     );
 

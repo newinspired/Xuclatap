@@ -1,5 +1,17 @@
 
 
 .container-information-evenement{
+    display : flex;
+    flex-direction: column;
+    align-items: center;
     padding : 20vh 0px;
+
+    p{
+        text-align: left;
+    } 
+
+    .strong {
+        font-weight: bold;
+    }
+    
 }
