@@ -127,8 +127,7 @@ const History = () => {
                         En conclusion, soyez prudents en faisant confiance aux Maîtres Vinaigriers qui présenteront en leur boutique l’affiche nominative, portant l’année en cours, indiquant qu’ils ont pris l’engagement suivant : 
                     </p>
 
-                    <h2>
-                        Pour l’élaboration naturelle et traditionnelle du vinaigre :
+                    <h2> Pour l’élaboration naturelle et traditionnelle du vinaigre :
                     </h2>
 
                     <div className="separator"></div>
@@ -137,7 +136,7 @@ const History = () => {
                     <li>
                         <strong>Utilisation exclusive de la méthode orléanaise</strong> avec fermentation,
                         sans procédé non naturel.
-                    </li>
+                    </li> 
                     <li>
                         <strong>Exclusion de l’utilisation de tout autre procédé</strong> : acétateur,
                         cuve close réfrigérée et oxygénée, etc.
