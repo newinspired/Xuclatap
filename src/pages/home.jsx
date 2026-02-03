@@ -16,7 +16,7 @@ function Home() {
         <section className="part-zero">
           <img src={canigouImg} alt="Photo du Canigou"   fetchPriority="high" decoding="async"/>
           <div className="description-img">
-            <p><span className="strong">Le massif du Canigou (Pyrénées-Orientales)</span> Lieu de naissance de la "Confrérie Xuclatap des grands vinaigres"</p>
+            <p><strong>Le massif du Canigó (Pyrénées-Orientales)</strong> Lieu de naissance de la "Confrérie Xuclatap des grands vinaigres"</p>
           </div>
         </section>
 
