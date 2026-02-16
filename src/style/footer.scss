@@ -1,20 +1,16 @@
-
-$title-color: #D40050;
-
 $title-font: "Cormorant Garamond", serif;
 $p-font: 'Inter', sans-serif;
 
-$color : #ac1e44;
+$color : #941737;
 
-.white-separator{
-    margin : 10px 0px;
-    width: 200px;
-    height: 1px;
-    background: white;
-    margin : 0px 15vw;
+.separator{
+    display: flex;
+    align-items: center;
+    width : 10vw;
+    height : 1px;
+    background-color: white;
+    margin : 20px 0px;
 }
-
-
 
 footer {
     margin : 0px;
@@ -31,21 +27,38 @@ footer {
     .footer-introduction{
         display : flex;
         flex-direction : column;
+        align-items : center;
+        text-align : center;
+
+        @media (max-width: 768px) {
+            text-align: left;
+        }
     }
 
     .footer-legal{
         display: flex;
         flex-direction: column;
+        text-align : center;
         margin-top : 30px;
         font-family : $p-font;
         font-size : clamp(1.2rem, 2.5vw, 1.5rem);
+
+        @media (max-width: 768px) {
+            text-align: left;
+        }
     }
 
     .music-toggle{
         display : flex;
+        justify-content: center;
+        text-align: center;
         margin : 0px 15vw;
-        gap : 3vw;
+        gap : 20px;
         align-items: center;
+
+        @media (max-width: 768px) {
+            text-align: left;
+        }
 
             p{
                 font-family : $p-font;

@@ -84,6 +84,13 @@ const Header = ({ animateTitle = false }) => {
             </NavLink>
 
             <NavLink
+              to="/vinaigrier"
+              className={({ isActive }) => (isActive ? "active" : "")}
+            >
+              Les Maîtres Vinaigriers
+            </NavLink>
+
+            <NavLink
               to="/bibliotheque"
               className={({ isActive }) => (isActive ? "active" : "")}
             >

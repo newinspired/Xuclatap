@@ -5,7 +5,11 @@ $title-font: "Cormorant Garamond", serif;
 $p-font: 'Inter', sans-serif;
 
 ul li{
-    margin-bottom: 2rem;
+  margin-bottom: 2rem;
+}
+
+.separator{
+    margin : 20px 0px;
 }
 
 .recipe-page {
@@ -35,6 +39,7 @@ ul li{
 
   .recipe-page-container-image {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     margin-bottom : 2rem;
@@ -51,6 +56,12 @@ ul li{
       margin: 0px 2vw;
       padding : 0;
       max-width : 500px;
+      font-family : $title-font;
+      font-weight : 600;
+      font-size : clamp(3rem, 3vw, 5rem);
+      text-align : center;
+      margin : 0px;
+      padding : 0px 15vw;
     }
 
     img{

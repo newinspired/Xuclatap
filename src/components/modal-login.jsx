@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { login } from "../services/auth-service.js";
-import "../style/modal-login.scss";
 
 const LoginModal = ({ onClose, onLoginSuccess }) => {
   const [email, setEmail] = useState("");

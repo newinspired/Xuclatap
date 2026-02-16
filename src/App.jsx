@@ -5,6 +5,7 @@ import { RECIPES } from "../backend/data/recipes";
 
 import Home from "./pages/home.jsx";
 import History from "./pages/History.jsx";
+import Vinaigriers from "./pages/vinaigriers.jsx";
 import Library from "./pages/Library.jsx";
 import Evenement from "./pages/Evenement.jsx";
 import RecipePage from "./components/RecipePage.jsx";
@@ -37,6 +38,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} /> 
         <Route path="/histoire" element={<History />} />
+        <Route path="/vinaigrier" element={<Vinaigriers />} />
         <Route
           path="/bibliotheque"
           element={

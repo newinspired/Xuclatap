@@ -1,0 +1,117 @@
+$title-font: "Cormorant Garamond", serif;
+$p-font: "Inter", sans-serif;
+$color: #ac1e44;
+$title-color: #D40050;
+
+.separator {
+  margin : 10px 0px;
+  width: 200px;
+  height: 1px;
+  background-color: $title-color!important;
+}
+
+.vinaigriers-page {
+  padding: 80px 10vw;
+}
+
+.vinaigriers-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 60px;
+
+}
+
+.vinaigriers-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+
+  @media (max-width: 1000px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.vinaigrier-card {
+  display: flex;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+
+    @media (max-width: 640px) {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    p, ul{
+        font-family : $p-font;
+        font-size : clamp(1.5rem, 2.5vw, 2.5rem);
+        font-weight : 300;
+        max-width: 1200px;
+        padding : 0px;
+    }
+
+    h3{
+        font-family : $title-font;
+        font-weight : 500;
+        font-size : clamp(2rem, 2vw, 3rem);
+        text-align : center;
+        margin : 0px;
+        padding : 0px;
+    }
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+}
+
+.vinaigrier-left {
+  background: $color;
+  color: white;
+  width : 140px;
+  min-width: 140px;
+  text-align:center;
+  align-items : center;
+  justify-content: center;
+
+  @media (max-width: 768px) {
+    padding-bottom : 20px;
+  }
+
+  @media (max-width: 768px) {
+    width : 100%;
+  }
+  
+  .departement {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 20px 0px;
+  }
+
+  h3 {
+    font-family: $title-font;
+    font-size: clamp(2rem, 2vw, 2.5rem);
+    margin : 0px 5px;
+  }
+}
+
+.vinaigrier-right {
+  padding: 30px;
+  font-family: $p-font;
+
+  h4 {
+    font-family: $title-font;
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  p {
+    margin-bottom: 8px;
+    font-size: 1.5rem;
+  }
+}

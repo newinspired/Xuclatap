@@ -1,0 +1,200 @@
+[
+  {
+    "departement": "03",
+    "nom": "Claire Le Mogne",
+    "entreprise": "Vinaigres de la Carrière",
+    "adresse": "4, chemin de la Carrière, 03170 MONTVICQ",
+    "region": "Bourbonnais",
+    "telephone": "06 82 77 17 06 / 06 81 21 19 98",
+    "email": "vinaigredelacarriere@free.fr"
+  },
+  {
+    "departement": "11",
+    "nom": "Cyril Codina",
+    "entreprise": "Vinaigrerie Cyril Codina",
+    "adresse": "16 boulevard de la Promenade, 11220 LAGRASSE",
+    "region": "Languedoc",
+    "telephone": "05 62 68 20 / 06 77 51 41 11",
+    "email": "vinaigrerie.cc@gmail.com"
+  },
+  {
+    "departement": "13",
+    "nom": "Laurent Boyer",
+    "entreprise": "Vinaigrerie artisanale Côte Bleue",
+    "adresse": "22 Avenue des Micocoulier, 13960 SAUSSET LES PINS",
+    "region": "Provence",
+    "telephone": "06 12 31 96 12",
+    "email": "vinaigreriecotebleue@gmail.com"
+  },
+  {
+    "departement": "16",
+    "nom": "Françoise Fleuriet",
+    "entreprise": "Vinaigrerie Françoise Fleuriet",
+    "adresse": "293, rue d'Angoulême - 16170 Rouillac",
+    "region": "Charente",
+    "telephone": "05 45 21 72 75 / 06 88 77 29 79",
+    "email": "francoise.fleuriet16@orange.fr"
+  },
+  {
+    "departement": "20",
+    "nom": "Catherine Pepe",
+    "entreprise": "La Vinaigrerie de Balagne",
+    "adresse": "11 Piaghja Di l’Osari, 20226 PALASCA",
+    "region": "Corse",
+    "telephone": "06 14 22 38 36",
+    "email": "vinaigreriedebalagne@gmail.com"
+  },
+  {
+    "departement": "29",
+    "nom": "Matthieu Huet",
+    "entreprise": "Cidrerie de l’Apothicaire",
+    "adresse": "Kerguilan, 29360 CLOHARS CARNOÊT",
+    "region": "Bretagne",
+    "telephone": "06 70 44 53 60",
+    "email": "cidreriedelapothicaire@gmail.com"
+  },
+  {
+    "departement": "32",
+    "nom": "Cécile Giorza",
+    "entreprise": "Domaine de l’Airial",
+    "adresse": "Domaine de l’Airial Au Bourda, 32330 LAGRAULET DU GERS",
+    "region": "Gascogne",
+    "telephone": "05 62 68 20 04",
+    "email": "contact@vinaigrerie-airial.fr"
+  },
+  {
+    "departement": "34",
+    "nom": "Bernard Baldy",
+    "entreprise": "Confrérie des Becos Figos",
+    "adresse": "20 Lot les Aires, 34120 NEZIGNAN L’EVEQUE",
+    "region": "Languedoc",
+    "telephone": "04 67 98 86 43 / 06 67 22 32 53",
+    "email": "becosfigos34120@gmail.com"
+  },
+  {
+    "departement": "34",
+    "nom": "Nicolas Robinson",
+    "entreprise": "Vinaigrerie Montpelliéraine",
+    "adresse": "4 rue des Arcs-Boutants, 34270 LES MATELLES",
+    "region": "Languedoc",
+    "telephone": "06 22 28 31 52",
+    "email": "nicolas.robinson@icloud.com"
+  },
+  {
+    "departement": "45",
+    "nom": "Paul-Olivier Claudepierre",
+    "entreprise": "Vinaigrerie Martin Pouret",
+    "adresse": "11, rue Jeanne d’Arc, 45000 ORLEANS",
+    "region": "Orléanais",
+    "telephone": "02 38 62 19 64 / 02 38 88 78 49",
+    "email": "po-claudepierre@martin-pouret.com"
+  },
+  {
+    "departement": "49",
+    "nom": "Jérôme Antrillat",
+    "entreprise": "Vinaigrerie les Bouchettes",
+    "adresse": "1 rue de la Croix Pinot, 49260 SAINT MACAIRE DU BOIS",
+    "region": "Anjou",
+    "telephone": "02 41 03 02 77",
+    "email": "vinaigredelanjou@yahoo.fr"
+  },
+  {
+    "departement": "56",
+    "nom": "Philippe de Kermoysan et Guénael de Pinieux",
+    "entreprise": "Cidrerie Kerné",
+    "adresse": "Château de Pinieux 56220 LIMERZEL",
+    "region": "Bretagne",
+    "telephone": "06 12 93 36 18",
+    "email": "chateau.de.pinieux@gmail.com"
+  },
+  {
+    "departement": "58",
+    "nom": "Yves Lebrun",
+    "entreprise": "Vinaigrerie Poil Fol",
+    "adresse": "1 route de Pommeray 58170 SAVIGNY POIL FOL",
+    "region": "Bourgogne",
+    "telephone": "06 66 20 10 04",
+    "email": "poilfol.vinaigrerie@gmail.com"
+  },
+  {
+    "departement": "59",
+    "nom": "Anthony Guermonprez",
+    "entreprise": "Vinaigrerie Mère",
+    "adresse": "3 Av. Bailly Ducroquet, 59130 LAMBERSART",
+    "region": "Hauts de France",
+    "telephone": "07 69 19 09 82",
+    "email": "anthony@vinaigreriemere.fr"
+  },
+  {
+    "departement": "64",
+    "nom": "Jean-Philippe Lanouguère",
+    "entreprise": "Vinaigrerie Saint-Jacques",
+    "adresse": "6 Rue Ramuntcho, 64130 MAULEON-LICHARRE",
+    "region": "Pays Basque",
+    "telephone": "06 16 54 22 83",
+    "email": "monvinaigre@yahoo.com"
+  },
+  {
+    "departement": "64",
+    "nom": "Manolo Alcayaga",
+    "entreprise": "Confrérie des Amateurs de Sagarno de la Bidassoa",
+    "adresse": "39 r Richelieu, 64700 HENDAYE",
+    "region": "Nouvelle Aquitaine",
+    "telephone": "06 86 23 58 51",
+    "email": "manoloalcayaga@hotmail.com"
+  },
+  {
+    "departement": "66",
+    "nom": "Chandra Brune",
+    "entreprise": "Vinaigrerie la Guinelle",
+    "adresse": "Hameau de Cosprons 66660 PORT VENDRES",
+    "region": "Pays Catalan",
+    "telephone": "04 68 98 01 76 / 06 17 01 54 14",
+    "email": "info@levinaigre.com"
+  },
+  {
+    "departement": "66",
+    "nom": "Clémentine Herre",
+    "entreprise": "Domaine Tambour",
+    "adresse": "Le Caveau, 138 Av. du Puig del Mas, 66650 BANYULS SUR MER",
+    "region": "Pays Catalan",
+    "telephone": "04 68 88 12 48",
+    "email": "domainetambour@gmail.com"
+  },
+  {
+    "departement": "66",
+    "nom": "Gilles Prissette et Jean-Pierre Centene",
+    "entreprise": "SCA l’Etoile",
+    "adresse": "26 Avenue du Puig del Mas, 66650 BANYULS SUR MER",
+    "region": "Pays Catalan",
+    "telephone": "04 68 88 00 10",
+    "email": "gilles@caveletoile.com"
+  },
+  {
+    "departement": "66",
+    "nom": "Henri Ferré",
+    "entreprise": "Vinaigrerie artisanale du Roussillon",
+    "adresse": "1 rue de Cerdagne 66440 TORREILLES",
+    "region": "Pays Catalan",
+    "telephone": "06 10 49 41 89",
+    "email": "sashfimmobilier@gmail.com"
+  },
+  {
+    "departement": "66",
+    "nom": "Sylvain Vivès",
+    "entreprise": "Vinaigrerie des Domaines",
+    "adresse": "3, rue de la Fontaine, 66130 CORBERE",
+    "region": "Pays Catalan",
+    "telephone": "06 63 93 36 48",
+    "email": "v2d@gmx.fr"
+  },
+  {
+    "departement": "73",
+    "nom": "Benoît Badin et Sylvie Millefaut",
+    "entreprise": "Vinaigrerie artisanale Millefaut et Badin",
+    "adresse": "102 rue de l’Ebène 73410 LA BIOLLE",
+    "region": "Savoie",
+    "telephone": "06 37 20 59 11",
+    "email": "vinaigreriemb@gmail.com"
+  }
+]

@@ -10,4 +10,5 @@ export const RECIPE_CATEGORIES = [
   { key: "dessert", label: "Dessert" },
   { key: "cocktail", label: "Cocktail" },
   { key: "vin", label: "Vin" }
+  { key: "sauce", label: "Sauce" }
 ];

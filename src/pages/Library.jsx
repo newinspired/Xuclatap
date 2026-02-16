@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import "../style/library.scss";
-import LoginModal from "../components/modal-login.jsx";
 import RecipeModal from "../components/modal-recipes.jsx";
 
 const Library = ({ recipes, setRecipes }) => {
@@ -19,13 +18,6 @@ const Library = ({ recipes, setRecipes }) => {
 
   const [isLoginOpen, setIsLoginOpen] = useState(false);
   const [isRecipeModalOpen, setIsRecipeModalOpen] = useState(false);
-
-  useEffect(() => {
-    const token = localStorage.getItem("xuclatap_token");
-    if (token) {
-      setIsAuthenticated(true);
-    }
-  }, []);
 
   const handleLoginSuccess = (token) => {
     localStorage.setItem("xuclatap_token", token);
@@ -123,9 +115,17 @@ const Library = ({ recipes, setRecipes }) => {
         {filteredRecipes.map((recipe) => (
           <div key={recipe.id} className="recipe-card">
             <Link to={`/recette/${recipe.id}`}>
-              {recipe.image && (
-                <img src={recipe.image} alt={recipe.title} />
-              )}
+              <div className="recipe-image-wrapper">
+                {recipe.image && (
+                  <img
+                    src={recipe.image}
+                    alt=""
+                    onError={(e) => {
+                      e.target.remove(); // supprime complètement l’image
+                    }}
+                  />
+                )}
+              </div>
               <h4>{recipe.title}</h4>
             </Link>
           </div>

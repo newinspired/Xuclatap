@@ -30,6 +30,14 @@ h3{
     margin : 0px;
 }
 
+h4{
+    font-family : $title-font;
+    font-weight : 600;
+    font-size : clamp(1.5rem, 2vw, 2.5rem);
+    text-align : center;
+    margin : 0px;
+}
+
 .login-button {
     display: none;
 }
@@ -96,8 +104,10 @@ h3{
     .recipes-grid {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
+        align-items: start;
+        justify-content: center;
         gap: 2vw;
-        margin: 70px 0px;
+        margin: 70px 8vw;
         justify-items: center;
 
         @media (max-width: 1400px) {
@@ -116,11 +126,13 @@ h3{
                 display: flex;
                 justify-content: center;
                 align-items: center;
-                width : 100%;
                 gap : 15px;
                 align-items: flex-start;
 
                 a {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
                     text-decoration: none;
                     color: inherit;
                     font-family : $p-font;
@@ -130,7 +142,7 @@ h3{
                 }
 
                 h4{
-                    margin-left : 5px;
+                    margin : 10px 3vw;
                 }
 
                 img{
@@ -155,3 +167,33 @@ h3{
         }
     }
 }   
+
+
+
+
+.recipe-image-wrapper {
+  width: clamp(25rem, 25vw, 30rem);
+  height: 200px;
+  border-radius: 15px;
+  overflow: hidden;
+
+  background: #9c9e9f;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recipe-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.recipe-card:hover .recipe-image-wrapper {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}

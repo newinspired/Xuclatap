@@ -4,7 +4,7 @@ import "../style/modal-recipe.scss";
 const RecipeModal = ({ onClose, onSubmit }) => {
   const [form, setForm] = useState({
     title: "",
-    category: "entrée",
+    category: "",
     ingredients: "",
     preparation: "",
     dressing: "",

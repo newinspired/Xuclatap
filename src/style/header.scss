@@ -14,7 +14,7 @@ $title-color: #D40050;
 
 .hero-title {
   font-family: $title-font;
-  font-size: clamp(5rem, 10vw, 12rem);
+  font-size: clamp(4rem, 10vw, 12rem);
   font-weight: 400;
   letter-spacing: 0.08em;
   color: $title-color;
@@ -59,7 +59,7 @@ $title-color: #D40050;
 }
 
 .container-header h2 {
-  font-size: clamp(1.5rem, 3vw, 3rem);
+  font-size: clamp(2rem, 3vw, 3rem);
   font-weight: 600;
   color: #9c9e9f;
 }
@@ -69,19 +69,31 @@ $title-color: #D40050;
   display: flex;
   justify-content: center;
   gap: 4vw;
+  margin : 0px 3vw;
 
   @media (max-width: 650px) {
     flex-direction: column;
     gap: 2vh;
   }
 
+  @media (max-width: 1200px) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
   a {
     position: relative;
     font-family: $p-font;
-    font-size: clamp(1.5rem, 2vw, 2.7rem);
+    font-size: clamp(1.8rem, 1.8vw, 2.5rem);
     font-weight: 400;
     color: black;
     text-decoration: none;
+
+
+    @media (max-width: 650px) {
+      font-size: clamp(1.5rem, 2.5vw, 3rem);
+    }
 
     
   &.active {

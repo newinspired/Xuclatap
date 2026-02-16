@@ -7,6 +7,7 @@ import barriquesImg from "../assets/barriques.webp";
 import canigouImg from "../assets/canigou.webp";
 import degustationImg from "../assets/degustation.webp";
 import tenuesImg from "../assets/tenues.webp";
+import paulilles from "../assets/paulilles.webp";
 
 function Home() {
   return (
@@ -44,6 +45,10 @@ function Home() {
               <div className="scroll-img-second">
                 <img src={degustationImg} alt="Vinaigre Xuclatap" />
                 <p>"Une méthode innovante"</p>
+              </div>
+              <div className="scroll-img-third">
+                <img src={paulilles} alt="Vinaigre Xuclatap" />
+                <p>"Bretagne ou pays catalan, la baie de Paulilles berceau de la confrérie"</p>
               </div>
             </div>
           </section>

@@ -22,7 +22,7 @@ const MusicToggle = () => {
   return (
     <>
     <div className="music-toggle">
-        <p>HYMNE CONFRERIE DES GRANDS VINAIGRES XUCLATAP :</p>
+        <p>Hymne confrerie des grands vinaigriers xuclatap :</p>
         <button onClick={toggleMusic}>
              {isPlaying ? "❚❚" : "▶︎"}
         </button>

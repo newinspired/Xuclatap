@@ -1,10 +1,13 @@
 import "../style/footer.scss";
 import { Link } from "react-router-dom";
 import MusicToggle from "./music-toggle.jsx";
+import Documents from "./documents.jsx";
 
 const Footer = () => {
   return (
     <footer className="site-footer">
+
+      <Documents />
       
       <div className="footer-introduction">
         <p>
@@ -16,6 +19,9 @@ const Footer = () => {
           Au plaisir de vous faire rencontrer nos Maîtres Vinaigriers
           et de répondre à vos attentes.
         </p>
+        <p>
+          Contactez-nous : cxgrandsvinaigres@gmail.com
+        </p>
 
         <p className="signature">
           Jean-Luc Vicens <br />
@@ -23,11 +29,12 @@ const Footer = () => {
             Président et <em>Gran Animador</em> de la Confrérie des Grands Vinaigres Xuclatap
           </span>
         </p>
-        <div className="white-separator"></div>
+        <div className="separator"></div>
       </div>
 
 
       <div className="footer-legal">
+        <MusicToggle />
         <p>
           Association œnogastronomique — Pyrénées-Orientales <br />
         </p>
@@ -35,9 +42,6 @@ const Footer = () => {
           © {new Date().getFullYear()} Confrérie des Grands Vinaigres Xuclatap
         </p>
       </div>
-
-      <MusicToggle />
-
     </footer>
   );
 };
