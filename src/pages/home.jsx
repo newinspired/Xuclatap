@@ -46,10 +46,6 @@ function Home() {
                 <img src={degustationImg} alt="Vinaigre Xuclatap" />
                 <p>"Une méthode innovante"</p>
               </div>
-              <div className="scroll-img-third">
-                <img src={paulilles} alt="Vinaigre Xuclatap" />
-                <p>"Bretagne ou pays catalan, la baie de Paulilles berceau de la confrérie"</p>
-              </div>
             </div>
           </section>
         </section>  
