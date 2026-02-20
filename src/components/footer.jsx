@@ -36,7 +36,7 @@ const Footer = () => {
       <div className="footer-legal">
         <MusicToggle />
         <p>
-          Association œnogastronomique — Pyrénées-Orientales <br />
+          Association œnogastronomique — PAYS CATALAN <br />
         </p>
         <p>
           © {new Date().getFullYear()} Confrérie des Grands Vinaigres Xuclatap

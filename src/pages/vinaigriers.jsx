@@ -37,6 +37,7 @@ const Vinaigriers = () => {
               <p><strong>Région :</strong> {v.region}</p>
               <p><strong>Téléphone :</strong> {v.telephone}</p>
               <p><strong>Email :</strong> {v.email}</p>
+              <p><strong>Site web :</strong> <a href={v.site} target="_blank" rel="noopener noreferrer">{v.site}</a></p>
             </div>
 
           </div>

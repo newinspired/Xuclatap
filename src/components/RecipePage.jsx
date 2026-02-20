@@ -40,9 +40,13 @@ const RecipePage = ({ recipes }) => {
 
         <h3>Ingrédients</h3>
         <ul className="ingredients">
-          {recipe.ingredients.split("\n").map((ingredient, index) => (
-            <li key={index}>{ingredient}</li>
-          ))}
+          {recipe.ingredients
+            .split("\n")
+            .map((ingredient) => ingredient.trim())
+            .filter((ingredient) => ingredient !== "")
+            .map((ingredient, index) => (
+              <li key={index}>{ingredient}</li>
+            ))}
         </ul>
 
         <h3>Préparation</h3>
