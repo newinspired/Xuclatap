@@ -1,6 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import { useState, useEffect } from "react";
-import { RECIPES } from "../backend/data/recipes";
+import { RECIPES } from "./data/recipes";
 
 
 import Home from "./pages/home.jsx";

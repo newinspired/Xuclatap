@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import "../style/library.scss";
-import RecipeModal from "../components/modal-recipes.jsx";
 
 const Library = ({ recipes, setRecipes }) => {
 
