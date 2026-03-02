@@ -4,7 +4,7 @@ export const RECIPES = [
     "id": 1,
     "type": "dessert",
     "title": "Pêches au vinaigre (Recette d’Apicius)",
-    "image": "/images/peche-au-vinaigre.webp",
+    "image": "/images/peche.webp",
     "ingredients": "1 kg de pêches\n3 cuillères à soupe de miel\n3 cuillères à soupe et demie d’huile d’olive\n1/3 de litre de vin\n15 cl de vin doux\n3,5 cuillères à soupe de vinaigre\n2 pincées de poivre\n2 cuillères à soupe de feuilles de menthe\n1/2 cuillère à café de germe de blé",
     "preparation": "Faire tremper les pêches dans de l’eau froide pendant 2 heures. Les faire cuire ensuite dans tous les autres ingrédients mélangés, sauf le germe de blé. Égoutter les fruits.",
     "service": "Lier le jus de cuisson avec le germe de blé avant de le reverser sur les pêches.",
