@@ -3,6 +3,11 @@ $p-font: "Inter", sans-serif;
 $color: #ac1e44;
 $title-color: #D40050;
 
+.vinaigrier-right a {
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
 .separator {
   margin : 10px 0px;
   width: 200px;
@@ -28,7 +33,7 @@ $title-color: #D40050;
   grid-template-columns: repeat(2, 1fr);
   gap: 40px;
 
-  @media (max-width: 1000px) {
+  @media (max-width: 1415px) {
     grid-template-columns: 1fr;
   }
 }
@@ -40,11 +45,13 @@ $title-color: #D40050;
   box-shadow: 0 8px 20px rgba(0,0,0,0.08);
   overflow: hidden;
   transition: transform 0.3s ease;
+  min-width: 560px;
 
     @media (max-width: 640px) {
       display: flex;
       flex-direction: column;
       align-items: center;
+      min-width: 270px;
     }
 
     p, ul{
@@ -79,12 +86,9 @@ $title-color: #D40050;
   align-items : center;
   justify-content: center;
 
-  @media (max-width: 768px) {
-    padding-bottom : 20px;
-  }
 
-  @media (max-width: 768px) {
-    width : 100%;
+  @media (max-width: 640px) {
+    width: 100%;
   }
   
   .departement {
@@ -103,6 +107,10 @@ $title-color: #D40050;
 .vinaigrier-right {
   padding: 30px;
   font-family: $p-font;
+
+    @media (max-width: 640px) {
+      max-height : 400px;
+    }
 
   h4 {
     font-family: $title-font;

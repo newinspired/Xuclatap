@@ -7,7 +7,7 @@ import barriquesImg from "../assets/barriques.webp";
 import canigouImg from "../assets/canigou.webp";
 import degustationImg from "../assets/degustation.webp";
 import tenuesImg from "../assets/tenues.webp";
-import paulilles from "../assets/paulilles.webp";
+import baieImg from "../assets/baie-de-paulilles.webp";
 
 function Home() {
   return (
@@ -39,13 +39,18 @@ function Home() {
 
             <div className="scroll-content">
               <div className="scroll-img-first">
-                <img src={intronisésImg} alt="Vinaigre Xuclatap" />
+                <img src={intronisésImg} alt="Membres en apparat de la confrérie" />
                 <p>"Chapitre d'intronisations dans le cloître"</p>
               </div>
               <div className="scroll-img-second">
-                <img src={degustationImg} alt="Vinaigre Xuclatap" />
+                <img src={degustationImg} alt="Des verres à vinaigres pour dégustations" />
                 <p>"Une méthode innovante"</p>
               </div>
+                <div className="scroll-img-third">
+                <img src={baieImg} alt="Photo de la baie de paulilles" />
+                <p>"La baie de Paulilles à la fin de l’hiver"</p>
+              </div>
+              
             </div>
           </section>
         </section>  

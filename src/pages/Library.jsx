@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import "../style/library.scss";
 
-const Library = ({ recipes, setRecipes }) => {
+const Library = ({ recipes }) => {
 
   const [activeFilter, setActiveFilter] = useState("tous");
 
@@ -46,11 +46,6 @@ const Library = ({ recipes, setRecipes }) => {
           id: Date.now(),
         },
       ];
-
-      localStorage.setItem(
-        "xuclatap_recipes",
-        JSON.stringify(updated)
-      );
 
       return updated;
     });
@@ -115,14 +110,18 @@ const Library = ({ recipes, setRecipes }) => {
           <div key={recipe.id} className="recipe-card">
             <Link to={`/recette/${recipe.id}`}>
               <div className="recipe-image-wrapper">
-                {recipe.image && (
+                {typeof recipe.image === "string" && recipe.image.trim() !== "" ? (
                   <img
                     src={recipe.image}
-                    alt=""
+                    alt={recipe.title}
                     onError={(e) => {
-                      e.target.remove(); // supprime complètement l’image
+                      e.target.style.display = "none";
                     }}
                   />
+                ) : (
+                  <div className="recipe-placeholder">
+                    <p>Recette proposée par la Confrérie Xuclatap</p>
+                  </div>
                 )}
               </div>
               <h4>{recipe.title}</h4>
