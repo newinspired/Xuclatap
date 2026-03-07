@@ -20,7 +20,7 @@ const Footer = () => {
           et de répondre à vos attentes.
         </p>
         <p>
-          Contactez-nous : cxgrandsvinaigres@gmail.com
+          Contactez-nous : cx.vinaigre.nature@gmail.com
         </p>
 
         <p className="signature">

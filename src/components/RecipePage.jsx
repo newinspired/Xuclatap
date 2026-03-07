@@ -18,6 +18,33 @@ const RecipePage = ({ recipes }) => {
     );
   }
 
+  const renderDressage = (dressage) => {
+    const items = Array.isArray(dressage) ? dressage : [dressage];
+
+    return items.map((item, i) => {
+
+      const isImage = typeof item === "string" &&
+        (item.endsWith(".jpg") ||
+        item.endsWith(".jpeg") ||
+        item.endsWith(".png") ||
+        item.endsWith(".webp") ||
+        item.endsWith(".avif"));
+
+      if (isImage) {
+        return (
+          <img
+            key={i}
+            src={item}
+            alt="Dressage du plat"
+            className="dressage-image"
+          />
+        );
+      }
+
+      return <p key={i}>{item}</p>;
+    });
+  };
+
   return (
     <section className="recipe-page">
       <button className="back-button" onClick={() => navigate("/bibliotheque")}>
@@ -68,10 +95,11 @@ const RecipePage = ({ recipes }) => {
         {recipe.dressage && (
           <>
             <h3>Dressage</h3>
-            <p>{recipe.dressage}</p>
+            <div className="dressage">
+              {renderDressage(recipe.dressage)}
+            </div>
           </>
         )}
-
         
         {recipe.information && (
           <>

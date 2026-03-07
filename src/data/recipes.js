@@ -1,6 +1,20 @@
 
 export const RECIPES = [
   {
+    "id": 0,
+    "type": "plat",
+    "title": "Sandre au beurre blanc - Risotto aux champignons",
+    "image": [
+      "/images/sandre-au-beurre-plat-photo.jpg", 
+      "/images/vinaigre-de-vin-aoc-savennieres.jpg"
+    ],
+    "ingredients": "Beurre blanc: recette inratable !\n\nIngrédients\n 3 échalotes ciselées finement (on utilise l'échalote traditionnelle IGP de l’Anjou, plantée et récoltée à la main)\n10 cl de vinaigre de vin d'AOC Savennières (vinaigre de vin blanc)\n10 cl de Saumur Blanc AOP (vin blanc sec)\n3 g de poivre moulu gros\n125 g de beurre demi sel coupé en petits dés\n1 cuillère à café de crème fraîche (astuce du chef pour ne pas rater de beurre blanc fait maison)\n\nRisotto aux champignons\n\nIngrédients\n300 g riz arborio ou carnaroli\n200 g de champignons, de préférence girolles ou cèpes\n1 échalote\n50 g parmesan\n1 litre bouillon de légumes\n15 cl vin blanc sec\nhuile d'olive\nsel, poivre\nen option et pour plus de saveur: thym ou romarin\n\nCuisson du sandre\n\nIngrédients\n4 filets de sandre\nhuile neutre (colza ou tournesol)\nbeurre",
+    "preparation": "Beurre blanc\n\nPréparation\nDans une casserole à fond épais, mettre vos échalotes, le vinaigre de Savennières et le poivre. Laisser réduire jusqu'à obtenir une consistance sirupeuse. Quand votre mélange est bien réduit, retirer-le du feu, incorporer la crème fraîche, puis un à un vos carrés de beurre et fouetter jusqu'à ce que le beurre soit comme une pommade. Ajouter un filet de vinaigre de vin blanc.\nAjuster l'assaisonnement en sel et poivre, mélanger.\n\nRisotto aux champignons\n\nPréparation\nNettoyer et couper les champignons.\nÉplucher et émincer l'échalote.\nFaire revenir les champignons et l’échalote dans une poêle avec un peu d’huile d’olive (ajouter les herbes suivant vos goûts).\nAjouter le riz et mélanger jusqu’à ce qu’il devienne translucide.\nDéglacer avec le vin blanc et laisser réduire à feu moyen.\nPendant ce temps, porter le bouillon à ébullition.\nVerser une louche de bouillon chaud sur le riz, en mélangeant constamment.\nLorsque le bouillon est absorbé, répéter cette opération jusqu’à la cuisson complète du riz.\nEn fin de cuisson, ajouter le parmesan, assaisonner et bien mélanger.\n\nCuisson du sandre\n\nPréparation\nRincer, sécher les filets, entailler légèrement la peau tous les 2 cm, saler et poivrer des deux côtés avant cuisson.\nMettre un peu d'huile dans une poêle antiadhésive. A feu moyen, côté peau, faire cuire au 2/3 les filets pour obtenir un croustillant parfait (3-4 minutes). Ajouter une noisette de beurre dans la poêle, retourner les filets, puis finir la cuisson 2-3 minutes.",
+    "service": "Dresser sur une assiette chaude. Bon appétit !",
+    "dressage": "/images/sandre-au-beurre-plat-photo.jpg",
+    "information": "ACTEURS\n\nVinaigre utilisé\n\nVinaigre de vin AOC Savennières\n\nDescription :\n100 % Chenin, de couleur paille aux reflets verts, au nez intense et complexe de tilleul et d’acacia.\nVendanges exclusivement manuelles.\nCe vinaigre est l’expression minérale des schistes de l’Anjou et possède une persistance aromatique élevée.\n\nUtilisation :\nCe vinaigre rare laisse place à toutes les imaginations pour l’art culinaire.\nIl est idéal pour un beurre blanc et pour cuisiner les viandes blanches.\n\nÉlevage et affinage en fût de chêne.\n7° d’acidité.\n\n\nMaître vinaigrier\n\nJérôme ANDRILLAT\nVinaigrerie Les Bouchettes\n1 rue de la Croix Pinot\n49260 Saint-Macaire-du-Bois\nhttps://www.vinaigres.net/\n\n\nChef cuisinier\n\nJean-Loup LEFEU\nLe Trianon\n14 quai Carnot\n49400 Saumur\nhttps://letrianon-saumur.fr/\n\n\nBoisson conseillée\n\nSaumur Blanc AOP\n\n\nAnimateur\n\nConfrérie des Grands Vinaigres Xuclatap"
+  },
+  {
     "id": 1,
     "type": "dessert",
     "title": "Pêches au vinaigre (Recette d’Apicius)",

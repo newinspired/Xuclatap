@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import "../style/library.scss";
+import RecipeCard from "../components/recipe-card.jsx";
 
 const Library = ({ recipes }) => {
 
@@ -107,26 +108,7 @@ const Library = ({ recipes }) => {
 
       <div className="recipes-grid">
         {filteredRecipes.map((recipe) => (
-          <div key={recipe.id} className="recipe-card">
-            <Link to={`/recette/${recipe.id}`}>
-              <div className="recipe-image-wrapper">
-                {typeof recipe.image === "string" && recipe.image.trim() !== "" ? (
-                  <img
-                    src={recipe.image}
-                    alt={recipe.title}
-                    onError={(e) => {
-                      e.target.style.display = "none";
-                    }}
-                  />
-                ) : (
-                  <div className="recipe-placeholder">
-                    <p>Recette proposée par la Confrérie Xuclatap</p>
-                  </div>
-                )}
-              </div>
-              <h4>{recipe.title}</h4>
-            </Link>
-          </div>
+          <RecipeCard key={recipe.id} recipe={recipe} />
         ))}
       </div>
 
