@@ -23,7 +23,7 @@ const RecipeCard = ({ recipe }) => {
 
         {images.length === 0 && (
           <div className="recipe-placeholder">
-            Recette proposée par la Confrérie Xuclatap
+            Recette proposée par Christophe Barnèdes - El Casot de la farga - Reynes 66400
           </div>
         )}
 

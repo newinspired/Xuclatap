@@ -56,6 +56,10 @@ const Library = ({ recipes }) => {
     <section className="library">
       <h2>Menu du trimestre</h2>
 
+        <p>
+          Les recettes proposées doivent pouvoir être réalisées par des non-profesionnel !
+        </p>
+
       <div className="filters-and-login">
         <div className="filters">
           <button onClick={() => setActiveFilter("tous")}>
