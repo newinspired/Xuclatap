@@ -2,7 +2,7 @@ import "../style/home.scss";
 
 import confreriesImg from "../assets/les-confreries.webp";
 import banniereImg from "../assets/banniere-xuclatap.webp";
-import intronisésImg from "../assets/intronises.webp";
+import intronisésImg from "../assets/unnamed.jpg";
 import barriquesImg from "../assets/barriques.webp";
 import canigouImg from "../assets/canigou.webp";
 import degustationImg from "../assets/degustation.webp";
