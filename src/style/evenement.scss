@@ -13,5 +13,42 @@
     .strong {
         font-weight: bold;
     }
+
+    .images-banquet{
+        display : flex;
+        justify-content: center;
+        gap : 5vw;
+        margin : 5vh 0px;
+
+        .image-banquet{
+            width : 25vw;
+            height : auto;
+            border-radius : 10px;
+        }
+    }
+
+    img{
+        width : 55vw;
+        height : auto;
+        border-radius : 10px;
+    }
+
+    .evenement-footer{
+        display : flex;
+        flex-direction : column;
+        align-items : center;
+
+        p{
+            text-align : left;
+        }
+
+        .image-banquet{
+            width : 30vw;
+            height : auto;
+            border-radius : 10px;
+            margin : 5vh 0px;
+        }
+
+    }
     
 }

@@ -19,3 +19,9 @@ If you are developing a production application, we recommend using TypeScript wi
 npm run dev 
 cd .\backend\
 nodemon index.js
+
+
+push manuel hostinger :
+
+npm install
+npm run build
